@@ -8,12 +8,21 @@
 :root{--bg:#08110c;--panel:#102319;--green:#45d17b;--lime:#b7ef69;--gold:#d8b44c;--muted:#b6c8bb;--line:#254b35}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#183c27 0,transparent 35%),var(--bg);color:#f5fff7;font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
 .wrap{width:min(1080px,92%);margin:auto}header{padding:22px 0;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-weight:900;letter-spacing:.08em}.brand b{color:var(--green)}nav{display:flex;gap:16px;flex-wrap:wrap}a{color:#dfffea;text-decoration:none}nav a{font-size:.9rem;color:var(--muted)}.hero{padding:58px 0 38px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}.eyebrow{color:var(--lime);font-weight:700;letter-spacing:.13em;text-transform:uppercase;font-size:.78rem}h1{font-size:clamp(2.2rem,6vw,4.5rem);line-height:1.03;margin:12px 0}h1 span{color:var(--green)}.lead{color:var(--muted);max-width:600px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-block;padding:12px 18px;border-radius:12px;background:var(--green);color:#07130b;font-weight:800}.btn.secondary{background:transparent;border:1px solid var(--line);color:#eaffef}.profile-frame{min-height:310px;border:1px solid var(--line);border-radius:26px;background:linear-gradient(145deg,#1c422b,#0d1b12);display:grid;place-items:center;padding:20px;text-align:center}.photo-placeholder{width:160px;height:190px;border-radius:22px;border:2px dashed #6b9d79;display:grid;place-items:center;color:#c6e8ce;background:#0b1a10}.section{padding:32px 0}.section h2{font-size:1.7rem;margin:0 0 8px}.sub{color:var(--muted);margin-top:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{padding:20px;border:1px solid var(--line);background:linear-gradient(145deg,#132a1c,#0d1b12);border-radius:18px}.card .ico{font-size:1.6rem}.card h3{margin:8px 0 4px}.card p{margin:0;color:var(--muted);font-size:.94rem}.bio{border-left:3px solid var(--green);padding:4px 0 4px 18px;color:#e4f5e8}.notice{font-size:.84rem;color:#9fb5a5;border-top:1px solid var(--line);padding:22px 0 32px;margin-top:25px}footer{padding:24px 0;color:var(--muted);border-top:1px solid var(--line);font-size:.85rem}
-@media(max-width:700px){header{align-items:flex-start;flex-direction:column}.hero{grid-template-columns:1fr;padding-top:38px}.grid{grid-template-columns:1fr 1fr}.profile-frame{min-height:240px}}@media(max-width:440px){.grid{grid-template-columns:1fr}}
+.world-clock{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.clock-card{padding:20px;border:1px solid var(--line);background:linear-gradient(145deg,#132a1c,#0d1b12);border-radius:18px}.clock-card h3{margin:0;color:#eaffef;font-size:1rem}.clock-card .zone{color:var(--muted);font-size:.85rem}.clock-card time{display:block;color:var(--lime);font-size:clamp(1.7rem,4vw,2.4rem);font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:.04em;line-height:1.25;margin:12px 0 4px}.clock-card .clock-date{color:var(--muted);font-size:.9rem}.clock-card.local{border-color:var(--green)}
+@media(max-width:700px){header{align-items:flex-start;flex-direction:column}.hero{grid-template-columns:1fr;padding-top:38px}.grid{grid-template-columns:1fr 1fr}.profile-frame{min-height:240px}}@media(max-width:520px){.world-clock{grid-template-columns:1fr}}@media(max-width:440px){.grid{grid-template-columns:1fr}}
 </style></head>
 <body><div class="wrap">
-<header><div class="brand"><b>PARSHURAM</b> FOREVER BUSINESS</div><nav><a href="#about">माझ्याबद्दल</a><a href="#products">Products</a><a href="#business">Business</a><a href="#contact">Contact</a></nav></header>
+<header><div class="brand"><b>PARSHURAM</b> FOREVER BUSINESS</div><nav><a href="#about">माझ्याबद्दल</a><a href="#products">Products</a><a href="#business">Business</a><a href="#clock">World Clock</a><a href="#contact">Contact</a></nav></header>
 <main>
 <section class="hero"><div><div class="eyebrow">Welcome to my business</div><h1>Health. <span>Wellness.</span><br>Opportunity.</h1><p class="lead">Forever Living संबंधित उत्पादने आणि व्यवसायाची माहिती जाणून घ्या. योग्य माहिती, वैयक्तिक मार्गदर्शन आणि संपर्कासाठी स्वागत आहे.</p><div class="actions"><a class="btn" href="#products">Products पहा</a><a class="btn secondary" href="#contact">संपर्क करा</a></div></div><div class="profile-frame"><div><div class="photo-placeholder">तुमचा फोटो<br>इथे जोडायचा आहे</div><strong style="display:block;margin-top:12px">PARSHURAM</strong><small style="color:var(--muted)">Independent Business Information</small></div></div></section>
+<section class="section" id="clock"><h2>World Clock | जागतिक वेळ</h2><p class="sub">वेगवेगळ्या शहरांमधील सध्याची स्थानिक वेळ.</p><div class="world-clock" id="world-clock">
+<article class="clock-card local" data-time-zone="local"><h3>Your Local Time</h3><div class="zone">तुमच्या डिव्हाइसचा टाइम झोन</div><time class="clock-time">--:--:--</time><div class="clock-date">Loading…</div></article>
+<article class="clock-card" data-time-zone="Asia/Kolkata"><h3>Mumbai</h3><div class="zone">India · IST</div><time class="clock-time">--:--:--</time><div class="clock-date">Loading…</div></article>
+<article class="clock-card" data-time-zone="Europe/London"><h3>London</h3><div class="zone">United Kingdom · GMT/BST</div><time class="clock-time">--:--:--</time><div class="clock-date">Loading…</div></article>
+<article class="clock-card" data-time-zone="America/New_York"><h3>New York</h3><div class="zone">United States · ET</div><time class="clock-time">--:--:--</time><div class="clock-date">Loading…</div></article>
+<article class="clock-card" data-time-zone="Asia/Tokyo"><h3>Tokyo</h3><div class="zone">Japan · JST</div><time class="clock-time">--:--:--</time><div class="clock-date">Loading…</div></article>
+<article class="clock-card" data-time-zone="Australia/Sydney"><h3>Sydney</h3><div class="zone">Australia · AET</div><time class="clock-time">--:--:--</time><div class="clock-date">Loading…</div></article>
+</div></section>
 <section class="section" id="about"><h2>About Me | माझ्याबद्दल</h2><p class="sub">तुमचा परिचय</p><div class="bio"><p>नमस्ते, मी परशुराम आहे. मी मागील एक वर्षापासून Forever Living मध्ये काम करत आहे. आरोग्य आणि व्यवसाय संधीसाठी उत्तम प्रॉडक्ट्ससोबत मी इथे आहे.</p><p>Hello, I am Parshuram. I have been working with Forever Living for the past one year. I am here to share product information and business opportunities.</p></div></section>
 <section class="section" id="products"><h2>Products | प्रॉडक्ट्स</h2><p class="sub">उत्पादनांची अधिकृत माहिती, फोटो आणि सध्याची किंमत येथे जोडली जाईल.</p><div class="grid"><article class="card"><div class="ico">🌿</div><h3>Aloe Products</h3><p>उत्पादनांची माहिती लवकरच जोडू.</p></article><article class="card"><div class="ico">🥤</div><h3>Nutrition & Drinks</h3><p>उत्पादनांची माहिती लवकरच जोडू.</p></article><article class="card"><div class="ico">✨</div><h3>Personal Care</h3><p>उत्पादनांची माहिती लवकरच जोडू.</p></article></div></section>
 <section class="section" id="business"><h2>Business Opportunity</h2><p class="sub">व्यवसायाची माहिती, सुरुवात कशी करावी आणि वैयक्तिक मार्गदर्शन यासाठी संपर्क करा. उत्पन्नाची हमी दिली जात नाही.</p><div class="card"><h3>Learn more</h3><p>व्यवसायाची संपूर्ण माहिती आणि लागू अटी समजून घेण्यासाठी थेट चर्चा करा.</p></div></section>
@@ -21,4 +30,40 @@
 </main>
 <div class="notice">टीप: हे स्वतंत्र वैयक्तिक माहिती/व्यवसाय परिचयाचे पेज आहे; अधिकृत Forever Living वेबसाइट किंवा कंपनीचे अधिकृत ॲप नाही. उत्पादनांची नावे, किंमती आणि दावे प्रकाशित करण्यापूर्वी अधिकृत स्रोतांशी पडताळा करा.</div>
 <footer>© 2026 PARSHURAM FOREVER BUSINESS</footer>
-</div></body></html>
+</div>
+<script>
+(() => {
+  const clockCards = document.querySelectorAll('.clock-card[data-time-zone]');
+  const formatters = new Map();
+
+  function getFormatter(timeZone, options) {
+    const key = `${timeZone}:${JSON.stringify(options)}`;
+    if (!formatters.has(key)) {
+      formatters.set(key, new Intl.DateTimeFormat(undefined, { ...options, timeZone }));
+    }
+    return formatters.get(key);
+  }
+
+  function updateClocks() {
+    const now = new Date();
+    clockCards.forEach((card) => {
+      const timeZone = card.dataset.timeZone === 'local'
+        ? Intl.DateTimeFormat().resolvedOptions().timeZone
+        : card.dataset.timeZone;
+      const time = card.querySelector('.clock-time');
+      const date = card.querySelector('.clock-date');
+      time.textContent = getFormatter(timeZone, {
+        hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
+      }).format(now);
+      time.dateTime = now.toISOString();
+      date.textContent = getFormatter(timeZone, {
+        weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+      }).format(now);
+    });
+  }
+
+  updateClocks();
+  window.setInterval(updateClocks, 1000);
+})();
+</script>
+</body></html>
