@@ -1,0 +1,1908 @@
+[
+{
+"id": "716",
+"cat": "drinks",
+"price": 2319,
+"name": {
+"en": "Forever Aloe Vera Gel (TriPak - 3X330ml)",
+"mr": "फॉरएव्हर अलो वेरा जेल (ट्रायपॅक - ३x३३० मिली)",
+"hi": "फॉरएवर एलो वेरा जेल (ट्राईपैक - ३x३३० मिली)"
+},
+"pack": "3 x 330 ml",
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "फॉरएव्हर अलो वेरा जेल (ट्रायपॅक - ३x३३० मिली) हे कोरफडीचे (अलो वेरा) पिण्याचे जेल आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर एलो वेरा जेल (ट्राईपैक - ३x३३० मिली) एक एलोवेरा ड्रिंकिंग जेल है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "कोरफडीचे (अलो वेरा) पिण्याचे जेल",
+"hi": "एलोवेरा ड्रिंकिंग जेल"
+},
+"ing": null,
+"dirs": null,
+"src": "IN",
+"srcnote": "Only the official India price list confirms name and pack size. No label/product page found. Do not reuse the 1L Aloe Vera Gel label without verification.",
+"image": null
+},
+{
+"id": "196",
+"cat": "drinks",
+"price": 3503,
+"name": {
+"en": "Forever Freedom",
+"mr": "फॉरएव्हर फ्रीडम",
+"hi": "फॉरएवर फ्रीडम"
+},
+"pack": "33.8 FL OZ (1 Liter)",
+"desc": {
+"en": "Forever Freedom is an aloe vera drinking gel formulated for joint support. It combines stabilized aloe vera gel with glucosamine sulfate, chondroitin sulfate and MSM.",
+"mr": "फॉरएव्हर फ्रीडम हे फळांच्या चवीचे कोरफड पेय आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर फ्रीडम एक फलों के स्वाद वाला एलोवेरा ड्रिंक है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Aloe vera drinking gel / dietary supplement for joint support",
+"mr": "फळांच्या चवीचे कोरफड पेय",
+"hi": "फलों के स्वाद वाला एलोवेरा ड्रिंक"
+},
+"ing": "Stabilized Aloe Vera Gel (Juice), Sorbitol, Natural Orange Juice Concentrate (Flavor), Fructose, Glucosamine Sulfate, Chondroitin Sulfate, Natural Orange Flavor, Methyl Sulfonyl Methane, Ascorbic Acid (Antioxidant), Citric Acid, Potassium Sorbate (To Help Protect Flavor), Sodium Benzoate (To Help Protect Flavor), Tocopherol (Antioxidant).",
+"dirs": "Shake well. Refrigerate after opening. Contains Shellfish (Shrimp, Crab, Lobster).",
+"src": "global",
+"srcnote": "Source is the Israel/US-style product sheet, not India. Formulation may differ in India. Official India price list gives no pack size for 196. Sheet lists the product as #196. No official dosage directions found beyond shake/refrigerate.",
+"image": null
+},
+{
+"id": "83",
+"cat": "drinks",
+"price": 880,
+"name": {
+"en": "Fab Forever Active Boost Citrus 4x250ml",
+"mr": "फॅब फॉरएव्हर ॲक्टिव्ह बूस्ट सिट्रस ४x२५० मिली",
+"hi": "फैब फॉरएवर एक्टिव बूस्ट सिट्रस ४x२५० मिली"
+},
+"pack": "4 x 250 ml",
+"desc": {
+"en": "FAB (Forever Active Boost) is an energy drink for an active, busy lifestyle. Forever describes its boost as giving both immediate and long-term energy.",
+"mr": "फॅब फॉरएव्हर ॲक्टिव्ह बूस्ट सिट्रस ४x२५० मिली हे एनर्जी ड्रिंक आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फैब फॉरएवर एक्टिव बूस्ट सिट्रस ४x२५० मिली एक एनर्जी ड्रिंक है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Energy drink",
+"mr": "एनर्जी ड्रिंक",
+"hi": "एनर्जी ड्रिंक"
+},
+"ing": null,
+"dirs": null,
+"src": "IN",
+"srcnote": "Ingredients withheld: the only official sheet found is the generic US FAB #321 (not the India Citrus 4-pack), so the formulation may differ. For reference, that sheet's directions were 'One to three cans per day. Shake gently. Serve chilled.' and warning 'Not recommended for children or pregnant women. Consult doctor before using if you have a medical condition.' Pack size from the India price list.",
+"image": null
+},
+{
+"id": "836",
+"cat": "drinks",
+"price": 2267,
+"name": {
+"en": "Aloe Mango 1L",
+"mr": "अलो मँगो १ लि",
+"hi": "एलो मैंगो १ लि"
+},
+"pack": "1 L",
+"desc": {
+"en": "Forever Aloe Mango adds a tropical twist to Forever's line of aloe vera drinks. It is made with stabilized aloe vera inner leaf gel and natural mango puree concentrate.",
+"mr": "अलो मँगो १ लि हे फळांच्या चवीचे कोरफड पेय आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो मैंगो १ लि एक फलों के स्वाद वाला एलोवेरा ड्रिंक है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Aloe vera drinking gel with mango flavour",
+"mr": "फळांच्या चवीचे कोरफड पेय",
+"hi": "फलों के स्वाद वाला एलोवेरा ड्रिंक"
+},
+"ing": "Stabilized Aloe Vera Inner Leaf Gel (86.0% Aloe Vera Inner Leaf Gel, Ascorbic Acid And Citric Acid), Natural Mango Puree Concentrate (Flavor), Fructose, Natural Mango Flavor.",
+"dirs": "Shake well. Refrigerate after opening.",
+"src": "global",
+"srcnote": "Label is for product #736 (Slovakia gallery sheet); India code is 836. Percentages and formulation may differ in India. 1 L pack size confirmed by India price list.",
+"image": null,
+"dirs_t": {
+"mr": "नीट हलवा. उघडल्यानंतर फ्रिजमध्ये ठेवा.",
+"hi": "अच्छी तरह हिलाएं। खोलने के बाद फ्रिज में रखें।"
+}
+},
+{
+"id": "877",
+"cat": "drinks",
+"price": 2267,
+"name": {
+"en": "Aloe Peaches 1L",
+"mr": "अलो पीचेस १ लि",
+"hi": "एलो पीचेस १ लि"
+},
+"pack": "1 L",
+"desc": {
+"en": "Forever Aloe Peaches combines the benefits of aloe with a splash of sweetness. It is made with stabilized aloe vera inner leaf gel and natural peach puree.",
+"mr": "अलो पीचेस १ लि हे फळांच्या चवीचे कोरफड पेय आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो पीचेस १ लि एक फलों के स्वाद वाला एलोवेरा ड्रिंक है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Aloe vera drinking gel with peach flavour",
+"mr": "फळांच्या चवीचे कोरफड पेय",
+"hi": "फलों के स्वाद वाला एलोवेरा ड्रिंक"
+},
+"ing": "STABILIZED ALOE VERA INNER LEAF GEL [84.3% ALOE VERA INNER LEAF GEL, ASCORBIC ACID (ANTIOXIDANT) AND CITRIC ACID], NATURAL PEACH PUREE (FLAVOR), FRUCTOSE, NATURAL WHITE GRAPE JUICE CONCENTRATE (FLAVOR), NATURAL PEACH FLAVOR.",
+"dirs": "Consume 8 fl. oz. daily. Pour over ice or mix with fruit juice, and enjoy the delightful taste of nature's bounty any time of the day!",
+"src": "global",
+"srcnote": "Label is for product #777 (Greece gallery sheet); India code is 877. The older India catalogue (2018/19) states 84.5% aloe gel, so percentage differs by source/version. Verify against the India label.",
+"image": null
+},
+{
+"id": "834",
+"cat": "drinks",
+"price": 2267,
+"name": {
+"en": "Aloe Berry Nectar 1L",
+"mr": "अलो बेरी नेक्टर १ लि",
+"hi": "एलो बेरी नेक्टर १ लि"
+},
+"pack": "1 liter",
+"desc": {
+"en": "Forever Aloe Berry Nectar is an aloe vera drink that pairs the refreshing zing of cranberries with the sweet notes of apples.",
+"mr": "अलो बेरी नेक्टर १ लि हे फळांच्या चवीचे कोरफड पेय आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो बेरी नेक्टर १ लि एक फलों के स्वाद वाला एलोवेरा ड्रिंक है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Aloe vera drinking gel with cranberry and apple flavour",
+"mr": "फळांच्या चवीचे कोरफड पेय",
+"hi": "फलों के स्वाद वाला एलोवेरा ड्रिंक"
+},
+"ing": "STABILIZED ALOE VERA INNER LEAF GEL (91% ALOE VERA INNER LEAF GEL, ASCORBIC ACID AND CITRIC ACID), NATURAL APPLE JUICE CONCENTRATE (FLAVOR), FRUCTOSE, NATURAL CRANBERRY CONCENTRATE (FLAVOR).",
+"dirs": "Consume 8 fl. oz. daily, either alone or mixed with water to support digestion and natural energy levels.",
+"src": "global",
+"srcnote": "Label is for product #734 (global 2018 product page); India code is 834. The India 2018/19 brochure states 90.7% aloe gel versus 91% here. Verify against the India label. The directions text includes a 'support digestion' phrase taken from the official sheet; remove if you prefer no benefit wording.",
+"image": null
+},
+{
+"id": "815",
+"cat": "drinks",
+"price": 2267,
+"name": {
+"en": "Aloe Vera Gel 1L",
+"mr": "अलो वेरा जेल १ लि",
+"hi": "एलो वेरा जेल १ लि"
+},
+"pack": "1 liter",
+"desc": {
+"en": "Forever Aloe Vera Gel is an aloe vera drinking gel described by Forever as being as close to the real thing as you can get. It is sugar free, gluten free and contains no added preservatives. The India brochure notes it was the first product certified by the International Aloe Science Council for purity.",
+"mr": "अलो वेरा जेल १ लि हे कोरफडीचे (अलो वेरा) पिण्याचे जेल आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो वेरा जेल १ लि एक एलोवेरा ड्रिंकिंग जेल है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Aloe vera drinking gel",
+"mr": "कोरफडीचे (अलो वेरा) पिण्याचे जेल",
+"hi": "एलोवेरा ड्रिंकिंग जेल"
+},
+"ing": "STABILIZED ALOE VERA INNER LEAF GEL (99.7% ALOE VERA INNER LEAF GEL, ASCORBIC ACID AND CITRIC ACID)",
+"dirs": "Shake well. Refrigerate after opening.",
+"src": "global",
+"srcnote": "Label is for product #715 (global 2018 product page); India code is 815. India brochure states '99.7% inner leaf Aloe gel' and 1 ltr, consistent.",
+"image": null,
+"dirs_t": {
+"mr": "नीट हलवा. उघडल्यानंतर फ्रिजमध्ये ठेवा.",
+"hi": "अच्छी तरह हिलाएं। खोलने के बाद फ्रिज में रखें।"
+}
+},
+{
+"id": "9815",
+"cat": "drinks",
+"price": 1671,
+"name": {
+"en": "Aloe Vera Gel 1L - IND",
+"mr": "अलो वेरा जेल १ लि - IND",
+"hi": "एलो वेरा जेल १ लि - IND"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "अलो वेरा जेल १ लि - IND हे कोरफडीचे (अलो वेरा) पिण्याचे जेल आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो वेरा जेल १ लि - IND एक एलोवेरा ड्रिंकिंग जेल है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "कोरफडीचे (अलो वेरा) पिण्याचे जेल",
+"hi": "एलोवेरा ड्रिंकिंग जेल"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": null,
+"image": null
+},
+{
+"id": "9840",
+"cat": "drinks",
+"price": 1671,
+"name": {
+"en": "Aloe Pineapple 1L - IND",
+"mr": "अलो पायनॅपल १ लि - IND",
+"hi": "एलो पाइनएप्पल १ लि - IND"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "अलो पायनॅपल १ लि - IND हे फळांच्या चवीचे कोरफड पेय आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो पाइनएप्पल १ लि - IND एक फलों के स्वाद वाला एलोवेरा ड्रिंक है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "फळांच्या चवीचे कोरफड पेय",
+"hi": "फलों के स्वाद वाला एलोवेरा ड्रिंक"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": null,
+"image": null
+},
+{
+"id": "9803",
+"cat": "drinks",
+"price": 880,
+"name": {
+"en": "Forever Fab X Zero Sugar Energy Drink Coffee",
+"mr": "फॉरएव्हर फॅब एक्स झिरो शुगर एनर्जी ड्रिंक कॉफी",
+"hi": "फॉरएवर फैब एक्स ज़ीरो शुगर एनर्जी ड्रिंक कॉफी"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "फॉरएव्हर फॅब एक्स झिरो शुगर एनर्जी ड्रिंक कॉफी हे एनर्जी ड्रिंक आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर फैब एक्स ज़ीरो शुगर एनर्जी ड्रिंक कॉफी एक एनर्जी ड्रिंक है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "एनर्जी ड्रिंक",
+"hi": "एनर्जी ड्रिंक"
+},
+"ing": null,
+"dirs": null,
+"src": "IN",
+"srcnote": "Listed in the India price list without pack size. The AU product page (foreverliving.com/shop/aus/en-au/products/98034-FABX-COFFEE-4PACK) appeared in search but would not load (error page). No label found.",
+"image": null
+},
+{
+"id": "678",
+"cat": "drinks",
+"price": 548,
+"name": {
+"en": "Aloe Herbal Infusion",
+"mr": "अलो हर्बल इन्फ्युजन",
+"hi": "एलो हर्बल इन्फ्यूज़न"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "अलो हर्बल इन्फ्युजन हे हर्बल चहा (इन्फ्युजन) आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो हर्बल इन्फ्यूज़न एक हर्बल चाय (इन्फ्यूज़न) है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "हर्बल चहा (इन्फ्युजन)",
+"hi": "हर्बल चाय (इन्फ्यूज़न)"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": "No official sheet found. Searches returned only Aloe Blossom Herbal Tea (#200), a different product, and the India price list (name only); not used.",
+"image": null
+},
+{
+"id": "207",
+"cat": "bee",
+"price": 2199,
+"name": {
+"en": "Forever Bee Honey",
+"mr": "फॉरएव्हर बी हनी",
+"hi": "फॉरएवर बी हनी"
+},
+"pack": "17.6 oz (1.1 LB.) (0.5 KG)",
+"desc": {
+"en": "Forever Bee Honey is pure honey. Bees make it by traveling from flower to flower, removing the rich nectar. Forever's India catalogue presents it as a natural energy source and a nutritious sweetener.",
+"mr": "फॉरएव्हर बी हनी हे मध आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर बी हनी एक शहद है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Pure honey / natural food sweetener",
+"mr": "मध",
+"hi": "शहद"
+},
+"ing": "Pure Honey.",
+"dirs": "Can be eaten alone or as a natural food sweetener.",
+"src": "global",
+"srcnote": "US product sheet. India 2018/19 brochure lists 500g and suggests use as energy source, sugar substitute or by the spoon. India price list gives no pack size.",
+"image": null
+},
+{
+"id": "26",
+"cat": "bee",
+"price": 1513,
+"name": {
+"en": "Bee Pollen",
+"mr": "बी पोलन",
+"hi": "बी पोलन"
+},
+"pack": "100 tablets",
+"desc": {
+"en": "Forever Bee Pollen is a tablet made with granular bee pollen, which bees gather and bring back to their hives for food. Each tablet contains 500 mg of bee pollen.",
+"mr": "बी पोलन हे मधमाशी परागकण (बी पोलन) पूरक आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "बी पोलन एक मधुमक्खी पराग (बी पोलन) सप्लीमेंट है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Bee pollen dietary supplement tablet",
+"mr": "मधमाशी परागकण (बी पोलन) पूरक",
+"hi": "मधुमक्खी पराग (बी पोलन) सप्लीमेंट"
+},
+"ing": "Other ingredients: Honey, Stearic Acid, Silica and Royal Jelly. (Supplement Facts: Bee Pollen, granular 500 mg* per tablet.)",
+"dirs": "Begin by taking 1/4 tablet daily, then gradually increase intake to one tablet three times a day. Consult your physician before taking this or any other dietary supplement.",
+"src": "global",
+"srcnote": "US product sheet (#026). Contains honey and royal jelly (allergen relevance). Not verified against India label.",
+"image": null
+},
+{
+"id": "9207",
+"cat": "bee",
+"price": 911,
+"name": {
+"en": "Forever Tulsi Van Honey",
+"mr": "फॉरएव्हर तुळशी वन हनी",
+"hi": "फॉरएवर तुलसी वन हनी"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "फॉरएव्हर तुळशी वन हनी हे मध आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर तुलसी वन हनी एक शहद है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "मध",
+"hi": "शहद"
+},
+"ing": null,
+"dirs": null,
+"src": "IN",
+"srcnote": "Only listed in the India price list; no official label or page found.",
+"image": null
+},
+{
+"id": "31",
+"cat": "nutrition",
+"price": 347,
+"name": {
+"en": "Forever AloeTurm",
+"mr": "फॉरएव्हर अलोटर्म",
+"hi": "फॉरएवर एलोटर्म"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "फॉरएव्हर अलोटर्म हे Forever Living चे उत्पादन आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर एलोटर्म एक Forever Living का उत्पाद है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Forever Living product (details to be confirmed from the pack label)",
+"mr": "Forever Living चे उत्पादन",
+"hi": "Forever Living का उत्पाद"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": "No readable official source found. Global code is 676 (foreverliving.com shop pages are JS-rendered/unreadable); not listed in India brochure. India price list (Price_List_Jan26.pdf) confirms name only. Fetch attempts were cut off by a usage limit.",
+"image": null
+},
+{
+"id": "37",
+"cat": "nutrition",
+"price": 2171,
+"name": {
+"en": "Nature Min",
+"mr": "नेचर मिन",
+"hi": "नेचर मिन"
+},
+"pack": "180 tablets (30 servings of 6 tablets)",
+"desc": {
+"en": "Forever Nature-Min is a multimineral formula using bio-available forms of minerals. It uses a mineral base of natural seabed deposits and provides trace minerals along with key minerals found in the body.",
+"mr": "नेचर मिन हे आहार पूरक (डायटरी सप्लिमेंट) आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "नेचर मिन एक आहार पूरक (डाइटरी सप्लीमेंट) है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Multimineral dietary supplement tablets",
+"mr": "आहार पूरक (डायटरी सप्लिमेंट)",
+"hi": "आहार पूरक (डाइटरी सप्लीमेंट)"
+},
+"ing": "Calcium (Dicalcium Phosphate) 1000 mg, Iron (Ferrous Fumarate) 18 mg, Phosphorus (Dicalcium Phosphate) 665 mg, Iodine (Potassium Iodide) 150 mcg, Magnesium (Magnesium Oxide) 400 mg, Zinc (Zinc Sulfate) 15 mg, Selenium (Selenomethionine) 36 mcg, Copper (Copper Gluconate) 2 mg, Manganese (Manganese Gluconate) 6 mg, Molybdenum (Molybdenum Amino Acid Chelate) 36 mcg, Vanadium (Vanadium Amino Acid Chelate) 36 mcg. Other Ingredients: Natural sea mineral deposit, croscarmellose sodium, and stearic acid.",
+"dirs": "Six tablets daily as a dietary supplement.",
+"src": "global",
+"srcnote": "US-format sheet (FDA wording, %DV based on US). India formulation/label may differ. Not in India 2018/19 brochure. Panel assembled from sheet's Supplement Facts lines; %DV omitted.",
+"image": null
+},
+{
+"id": "39",
+"cat": "nutrition",
+"price": 3098,
+"name": {
+"en": "Forever Arctic Sea",
+"mr": "फॉरएव्हर आर्क्टिक सी",
+"hi": "फॉरएवर आर्कटिक सी"
+},
+"pack": "60 softgels",
+"desc": {
+"en": "Forever Arctic-Sea is a balanced supplement that uses both vegetable (olive) oil and pharmaceutical-grade fish oils. Each softgel provides 375 mg omega-3 fatty acids (225 mg EPA, 150 mg DHA) and 150 mg oleic acid.",
+"mr": "फॉरएव्हर आर्क्टिक सी हे आहार पूरक (डायटरी सप्लिमेंट) आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर आर्कटिक सी एक आहार पूरक (डाइटरी सप्लीमेंट) है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Omega-3 and omega-9 dietary supplement softgels",
+"mr": "आहार पूरक (डायटरी सप्लिमेंट)",
+"hi": "आहार पूरक (डाइटरी सप्लीमेंट)"
+},
+"ing": "Natural Fish Oil, Olive Oil, Gelatin, Glycerin, Purified Water, and D-Alpha Tocopherol. Contains Fish (Salmon, Anchovy, Mackerel, Sardines)",
+"dirs": "One softgel with meals three times daily as a dietary supplement.",
+"src": "global",
+"srcnote": "India brochure (code 039, 60 softgels) confirms name and pack but gives no ingredients/directions; ingredients and directions are from the US-format global sheet and may differ for India. Sheet says 'mercury-free'; kept out of description.",
+"image": null
+},
+{
+"id": "48",
+"cat": "nutrition",
+"price": 1881,
+"name": {
+"en": "Forever C Plus",
+"mr": "फॉरएव्हर सी प्लस",
+"hi": "फॉरएवर सी प्लस"
+},
+"pack": "100 tablets",
+"desc": {
+"en": "Forever C-Plus is a vitamin C supplement made with amla fruit extract, a plant-based source of vitamin C, and hesperidin, a citrus flavonoid. The India brochure describes it as a reformulation exclusive to India.",
+"mr": "फॉरएव्हर सी प्लस हे आहार पूरक (डायटरी सप्लिमेंट) आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर सी प्लस एक आहार पूरक (डाइटरी सप्लीमेंट) है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Vitamin C dietary supplement tablets",
+"mr": "आहार पूरक (डायटरी सप्लिमेंट)",
+"hi": "आहार पूरक (डाइटरी सप्लीमेंट)"
+},
+"ing": null,
+"dirs": null,
+"src": "IN",
+"srcnote": "India's C-Plus is a different formulation from global Forever Absorbent-C (oat bran/ascorbic acid sheet at https://gallery.foreverliving.com/gallery/FLP/download/products/048_Forever_AbsorbentC_ENG_v9.pdf, 100 tablets, 60 mg vit C, 1 tablet 3x daily). Global sheet NOT used for ingredients/directions because it does not match the India formula. Brochure ingredient mention is summarized, not a verbatim label, so ingredients left null.",
+"image": null
+},
+{
+"id": "65",
+"cat": "nutrition",
+"price": 2345,
+"name": {
+"en": "Garlic -Thyme",
+"mr": "गार्लिक -Thyme",
+"hi": "गार्लिक -Thyme"
+},
+"pack": "100 softgels",
+"desc": {
+"en": "Forever Garlic-Thyme combines odorless garlic concentrate and thyme in an odorless softgel.",
+"mr": "गार्लिक -Thyme हे आहार पूरक (डायटरी सप्लिमेंट) आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "गार्लिक -Thyme एक आहार पूरक (डाइटरी सप्लीमेंट) है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Garlic and thyme dietary supplement softgels",
+"mr": "आहार पूरक (डायटरी सप्लिमेंट)",
+"hi": "आहार पूरक (डाइटरी सप्लीमेंट)"
+},
+"ing": "Odorless Garlic Concentrate, liquid (bulb) 10 mg (Equivalent to 1,000 mg fresh garlic); Thyme, powdered (leaves) 50 mg. Other ingredients: Canola Oil, Gelatin, Glycerin, Lecithin, Beeswax, Purified Water, and Carob Extract. Contains Soy.",
+"dirs": "One softgel with each meal as a dietary supplement.",
+"src": "global",
+"srcnote": "2010 US-format sheet (version 8); India label may differ. Not in India 2018/19 brochure.",
+"image": null
+},
+{
+"id": "68",
+"cat": "nutrition",
+"price": 1344,
+"name": {
+"en": "Field of Greens",
+"mr": "फील्ड ऑफ ग्रीन्स",
+"hi": "फील्ड ऑफ ग्रीन्स"
+},
+"pack": "80 tablets",
+"desc": {
+"en": "Fields of Greens is a green-food tablet supplement from Forever Living Products. It contains barley grass, wheat grass, alfalfa and cayenne with honey.",
+"mr": "फील्ड ऑफ ग्रीन्स हे आहार पूरक (डायटरी सप्लिमेंट) आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फील्ड ऑफ ग्रीन्स एक आहार पूरक (डाइटरी सप्लीमेंट) है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Green food dietary supplement tablets",
+"mr": "आहार पूरक (डायटरी सप्लिमेंट)",
+"hi": "आहार पूरक (डाइटरी सप्लीमेंट)"
+},
+"ing": "Barley Grass, powdered (leaves) 120 mg; Wheat Grass (Triticum aestivum), powdered (leaves) 120 mg; Alfalfa, powdered (leaves) 120 mg; Cayenne, powdered (fruit) 1.7 mg. Other ingredients: Honey, Sorbitol, Magnesium Stearate, Stearic Acid and Silica. Contains Wheat.",
+"dirs": "One tablet, twice a day.",
+"src": "global",
+"srcnote": "Global name is 'Fields of Greens'. 2010 US-format sheet (version 8); India label may differ.",
+"image": null
+},
+{
+"id": "72",
+"cat": "nutrition",
+"price": 3582,
+"name": {
+"en": "Lycium Plus",
+"mr": "लायसियम प्लस",
+"hi": "लाइसियम प्लस"
+},
+"pack": "100 tablets",
+"desc": {
+"en": "Forever Lycium Plus is a dietary supplement containing antioxidants, bioflavonoids and other phytonutrients. Each tablet provides lycium fruit extract and licorice flavonoid extract.",
+"mr": "लायसियम प्लस हे आहार पूरक (डायटरी सप्लिमेंट) आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "लाइसियम प्लस एक आहार पूरक (डाइटरी सप्लीमेंट) है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Lycium and licorice flavonoid dietary supplement tablets",
+"mr": "आहार पूरक (डायटरी सप्लिमेंट)",
+"hi": "आहार पूरक (डाइटरी सप्लीमेंट)"
+},
+"ing": "Lycium Extract, powdered (fruit) 300 mg; Licorice Flavonoid Extract, powdered (root) 37.5 mg. Other ingredients: Microcrystalline Cellulose, Cellulose, Croscarmellose Sodium, Stearic Acid, Magnesium Stearate, and Silicon Dioxide.",
+"dirs": "One tablet, three times a day.",
+"src": "global",
+"srcnote": "2010 US-format sheet; India label may differ. Complexion claim omitted.",
+"image": null
+},
+{
+"id": "264",
+"cat": "nutrition",
+"price": 3712,
+"name": {
+"en": "Forever Active HA",
+"mr": "फॉरएव्हर ॲक्टिव्ह एचए",
+"hi": "फॉरएवर एक्टिव एचए"
+},
+"pack": "60 softgels (30 servings of 2)",
+"desc": {
+"en": "Forever Active HA provides a unique form of low molecular weight hyaluronic acid, with moisturizing and lubricating properties. It also contains ginger oil and turmeric.",
+"mr": "फॉरएव्हर ॲक्टिव्ह एचए हे आहार पूरक (डायटरी सप्लिमेंट) आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर एक्टिव एचए एक आहार पूरक (डाइटरी सप्लीमेंट) है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Hyaluronic acid dietary supplement softgels",
+"mr": "आहार पूरक (डायटरी सप्लिमेंट)",
+"hi": "आहार पूरक (डाइटरी सप्लीमेंट)"
+},
+"ing": "Hyaluronic Acid Complex 80 mg (low molecular weight Hyaluronic Acid from Sodium Hyaluronate); Ginger (Zingiber officinale) Oil (root) 50 mg; Turmeric (Curcuma longa), powdered (root) (95% Curcumin) 50 mg. Other ingredients: Soybean oil, gelatin, glycerin, yellow beeswax, maltodextrin, purified water, zinc oxide and lecithin. Contains Soy.",
+"dirs": "Two softgels daily as a dietary supplement.",
+"src": "global",
+"srcnote": "India brochure confirms 60 softgels and key ingredients. Panel line for hyaluronic acid complex was garbled in extraction ('providing 9% 80 mg'); amounts rechecked loosely, verify against PDF.",
+"image": null
+},
+{
+"id": "355",
+"cat": "nutrition",
+"price": 2780,
+"name": {
+"en": "Forever Immublend",
+"mr": "फॉरएव्हर इम्म्युब्लेंड",
+"hi": "फॉरएवर इम्म्यूब्लेंड"
+},
+"pack": "60 tablets",
+"desc": {
+"en": "Forever ImmuBlend is designed to support immune system function. It is a blend of fructooligosaccharides, lactoferrin, maitake and shiitake mushrooms, vitamin D, vitamin C and zinc.",
+"mr": "फॉरएव्हर इम्म्युब्लेंड हे आहार पूरक (डायटरी सप्लिमेंट) आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर इम्म्यूब्लेंड एक आहार पूरक (डाइटरी सप्लीमेंट) है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Immune support dietary supplement tablets",
+"mr": "आहार पूरक (डायटरी सप्लिमेंट)",
+"hi": "आहार पूरक (डाइटरी सप्लीमेंट)"
+},
+"ing": "Other ingredients: Microcrystalline cellulose, hydroxypropyl methylcellulose, stearic acid, magnesium stearate, croscarmellose sodium, silicon dioxide, sodium carboxymethylcellulose, dextrin, dextrose, soy lecithin and sodium citrate. Contains Soy.",
+"dirs": "Take 2 tablets daily as a dietary supplement. CAUTION: Consult your doctor before taking if you are pregnant, trying to conceive, or nursing.",
+"src": "global",
+"srcnote": "Sheet text had no Supplement Facts amounts; ingredients field holds only the verbatim 'Other ingredients'. Actives (FOS, lactoferrin, maitake, shiitake, vit D, vit C, zinc) listed in description from sheet/India brochure. Version 10 US-format sheet.",
+"image": null
+},
+{
+"id": "374",
+"cat": "nutrition",
+"price": 3574,
+"name": {
+"en": "Forever Vitolize Men",
+"mr": "फॉरएव्हर व्हायटोलाइज मेन",
+"hi": "फॉरएवर वाइटोलाइज़ मेन"
+},
+"pack": "60 softgels",
+"desc": {
+"en": "Vitolize is a men's vitality supplement formulated with botanicals such as saw palmetto, pygeum and pumpkin seed, along with vitamins, minerals and lycopene.",
+"mr": "फॉरएव्हर व्हायटोलाइज मेन हे आहार पूरक (डायटरी सप्लिमेंट) आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर वाइटोलाइज़ मेन एक आहार पूरक (डाइटरी सप्लीमेंट) है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Men's vitality dietary supplement softgels",
+"mr": "आहार पूरक (डायटरी सप्लिमेंट)",
+"hi": "आहार पूरक (डाइटरी सप्लीमेंट)"
+},
+"ing": null,
+"dirs": null,
+"src": "IN",
+"srcnote": "Only India brochure (code 374) readable; no label ingredients/directions. foreverliving.com shop pages returned error pages. Brochure ingredient list is a summary, not verbatim.",
+"image": null
+},
+{
+"id": "610",
+"cat": "nutrition",
+"price": 4227,
+"name": {
+"en": "Forever Active Pro-B",
+"mr": "फॉरएव्हर ॲक्टिव्ह प्रो-बी",
+"hi": "फॉरएवर एक्टिव प्रो-बी"
+},
+"pack": "30 capsules",
+"desc": {
+"en": "Forever Active Pro-B is a probiotic supplement designed to promote a healthy digestive system. It includes FloraActive, a range of probiotic strains, and provides 8 billion CFU per dose.",
+"mr": "फॉरएव्हर ॲक्टिव्ह प्रो-बी हे आहार पूरक (डायटरी सप्लिमेंट) आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर एक्टिव प्रो-बी एक आहार पूरक (डाइटरी सप्लीमेंट) है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Probiotic dietary supplement capsules",
+"mr": "आहार पूरक (डायटरी सप्लिमेंट)",
+"hi": "आहार पूरक (डाइटरी सप्लीमेंट)"
+},
+"ing": "Other ingredients: Hydroxypropyl methylcellulose, corn dextrin, fructooligosaccharides, magnesium stearate, and silicone dioxide. (Sheet has no strain list or Supplement Facts panel.)",
+"dirs": "Take one capsule daily with water. For best results, do not store at temperatures above 77 degrees F (25 degrees C).",
+"src": "global",
+"srcnote": "Slovak-hosted English sheet with US-style disclaimers; India brochure lists no pack size. Strain names not obtained. India formulation may differ.",
+"image": null
+},
+{
+"id": "624",
+"cat": "nutrition",
+"price": 3455,
+"name": {
+"en": "Forever Ivision",
+"mr": "फॉरएव्हर आयव्हिजन",
+"hi": "फॉरएवर आईविज़न"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "फॉरएव्हर आयव्हिजन हे आहार पूरक (डायटरी सप्लिमेंट) आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर आईविज़न एक आहार पूरक (डाइटरी सप्लीमेंट) है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "आहार पूरक (डायटरी सप्लिमेंट)",
+"hi": "आहार पूरक (डाइटरी सप्लीमेंट)"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": "No official iVision (#624) sheet found. Search only returned Forever Vision #235 (a different product) and unreadable shop pages; not used. Fetches cut off by usage limit.",
+"image": null
+},
+{
+"id": "551",
+"cat": "nutrition",
+"price": 7161,
+"name": {
+"en": "Forever Move",
+"mr": "फॉरएव्हर मूव्ह",
+"hi": "फॉरएवर मूव"
+},
+"pack": "90 softgels",
+"desc": {
+"en": "Forever Move is a supplement for supporting healthy muscles and joints. It contains two patented ingredients: NEM (an egg-derived ingredient) and BioCurc curcumin from turmeric.",
+"mr": "फॉरएव्हर मूव्ह हे आहार पूरक (डायटरी सप्लिमेंट) आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर मूव एक आहार पूरक (डाइटरी सप्लीमेंट) है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Muscle and joint support dietary supplement softgels",
+"mr": "आहार पूरक (डायटरी सप्लिमेंट)",
+"hi": "आहार पूरक (डाइटरी सप्लीमेंट)"
+},
+"ing": "Other ingredients: Refined soybean oil, gelatin, glycerin, purified water and dark carob extract. Contains Eggs, Soy and Fish.",
+"dirs": "Take three softgels daily.",
+"src": "global",
+"srcnote": "Greek-hosted English sheet has no Supplement Facts panel (refers to US label), so active amounts not obtained; only 'other ingredients' captured. Bioavailability claim omitted.",
+"image": null
+},
+{
+"id": "10018",
+"cat": "weight",
+"price": 367,
+"name": {
+"en": "Forever Garcinia - IND",
+"mr": "फॉरएव्हर गार्सिनिया - IND",
+"hi": "फॉरएवर गार्सिनिया - IND"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "फॉरएव्हर गार्सिनिया - IND हे Forever Living चे उत्पादन आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर गार्सिनिया - IND एक Forever Living का उत्पाद है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Forever Living product (details to be confirmed from the pack label)",
+"mr": "Forever Living चे उत्पादन",
+"hi": "Forever Living का उत्पाद"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": null,
+"image": null
+},
+{
+"id": "71",
+"cat": "weight",
+"price": 3306,
+"name": {
+"en": "Forever Garcinia Plus",
+"mr": "फॉरएव्हर गार्सिनिया प्लस",
+"hi": "फॉरएवर गार्सिनिया प्लस"
+},
+"pack": "70 softgels",
+"desc": {
+"en": "Forever Garcinia Plus is a caffeine-free softgel supplement designed to complement a healthy lifestyle. It combines Garcinia cambogia fruit extract, which contains hydroxycitric acid (HCA), with chromium picolinate.",
+"mr": "फॉरएव्हर गार्सिनिया प्लस हे आहार पूरक (डायटरी सप्लिमेंट) आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर गार्सिनिया प्लस एक आहार पूरक (डाइटरी सप्लीमेंट) है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "A Garcinia cambogia and chromium picolinate softgel dietary supplement.",
+"mr": "आहार पूरक (डायटरी सप्लिमेंट)",
+"hi": "आहार पूरक (डाइटरी सप्लीमेंट)"
+},
+"ing": "Garcinia cambogia extract, safflower oil, gelatin, glycerin, medium-chain triglyceride vegetable oil (MCT or thin oil), purified water, beeswax, soy lecithin, carob extract, titanium dioxide, and chromium picolinate. Contains Soy.",
+"dirs": "One softgel three times daily, preferably 30-60 minutes before meals.",
+"src": "global",
+"srcnote": "Ingredients/directions from ISR sheet; India brochure confirms name, 70 softgels, 'Contains soy' and lists product code 071 but gives no full ingredient list. Indian formulation may differ. Official FDA-style disclaimer omitted; sheet's weight/fat-conversion claims deliberately not reproduced.",
+"image": null
+},
+{
+"id": "699",
+"cat": "weight",
+"price": 1135,
+"name": {
+"en": "Forever Fiber - Orange",
+"mr": "फॉरएव्हर फायबर - ऑरेंज",
+"hi": "फॉरएवर फाइबर - ऑरेंज"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "फॉरएव्हर फायबर - ऑरेंज हे फायबर पूरक आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर फाइबर - ऑरेंज एक फाइबर सप्लीमेंट है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "फायबर पूरक",
+"hi": "फाइबर सप्लीमेंट"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": null,
+"image": null
+},
+{
+"id": "10017",
+"cat": "weight",
+"price": 1537,
+"name": {
+"en": "Forever Lite Ultra Kulfi",
+"mr": "फॉरएव्हर लाइट अल्ट्रा कुल्फी",
+"hi": "फॉरएवर लाइट अल्ट्रा कुल्फी"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "फॉरएव्हर लाइट अल्ट्रा कुल्फी हे प्रोटीन शेक पावडर आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर लाइट अल्ट्रा कुल्फी एक प्रोटीन शेक पाउडर है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "प्रोटीन शेक पावडर",
+"hi": "प्रोटीन शेक पाउडर"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": null,
+"image": null
+},
+{
+"id": "473",
+"cat": "weight",
+"price": 8233,
+"name": {
+"en": "Forever Argi+",
+"mr": "फॉरएव्हर अर्गी प्लस",
+"hi": "फॉरएवर अर्गी प्लस"
+},
+"pack": "30 packets (India brochure); US sheet 30 servings of 10 g",
+"desc": {
+"en": "Forever Argi+ is an L-arginine and vitamin complex in single-serve stickpacks, with a proprietary Forever Fruit Blend. Each serving provides 5 g of L-arginine along with vitamins C, D3, K2 and B vitamins. The official sheet states L-arginine is converted into nitric oxide in the body to help support circulation.",
+"mr": "फॉरएव्हर अर्गी प्लस हे आहार पूरक (डायटरी सप्लिमेंट) आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर अर्गी प्लस एक आहार पूरक (डाइटरी सप्लीमेंट) है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "An L-arginine and vitamin powder drink mix in stickpacks.",
+"mr": "आहार पूरक (डायटरी सप्लिमेंट)",
+"hi": "आहार पूरक (डाइटरी सप्लीमेंट)"
+},
+"ing": "Supplement facts per serving: Vitamin C 100 mg, Vitamin D3 2500 IU, Vitamin K2 20 mcg, Thiamin 1.5 mg, Riboflavin 0.43 mg, Niacin 20 mg, Vitamin B6 2.0 mg, Folate 400 mcg, Vitamin B12 50 mcg, Biotin 300 mcg, Pantothenic acid 10 mg, L-Arginine 5 g, Proprietary Forever Fruit Blend 114 mg (grape skin, pomegranate, red grape, black currant, elderberry, raspberry, Morello cherry, blackberry, blueberry). Other ingredients: citric acid, maltodextrin, silicon dioxide, xylitol, modified food starch, d-ribose, sucralose, natural mixed berry flavor, dicalcium phosphate, microcrystalline cellulose, mannitol, monopotassium phosphate.",
+"dirs": "Mix one packet with 8 fl. oz. (240 mL) of water or another beverage, once daily. Consult a doctor before use if you are pregnant, nursing, or have a medical condition. Keep out of reach of children.",
+"src": "global",
+"srcnote": "Fetch tool paraphrased this PDF, so ingredient wording is not guaranteed verbatim; re-check the PDF. US (FLP) formulation; Indian version may differ. Sheet states 'per 1 level scoop 10 g' while pack is stickpacks.",
+"image": null
+},
+{
+"id": "86",
+"cat": "weight",
+"price": 691,
+"name": {
+"en": "Fastbreak Energy Bars",
+"mr": "फास्टब्रेक एनर्जी बार्स",
+"hi": "फास्टब्रेक एनर्जी बार्स"
+},
+"pack": "2 oz (per bar)",
+"desc": {
+"en": "Forever Fast Break Energy Bars are described as a meal replacement for an on-the-go lifestyle and an ideal way for active individuals to keep up in a fast-paced world. Each bar has 220 calories.",
+"mr": "फास्टब्रेक एनर्जी बार्स हे एनर्जी बार आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फास्टब्रेक एनर्जी बार्स एक एनर्जी बार है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "A peanut-based energy bar for active, on-the-go use.",
+"mr": "एनर्जी बार",
+"hi": "एनर्जी बार"
+},
+"ing": null,
+"dirs": null,
+"src": "global",
+"srcnote": "Not in India brochure. Global codes 246 (2016 brochure) / 520 (current US) do not match India code 86; name match only. Allergen note: contains peanuts, milk and soy. No official ingredient list located.",
+"image": null
+},
+{
+"id": "22",
+"cat": "skin",
+"price": 350,
+"name": {
+"en": "Aloe Lips With Jojoba",
+"mr": "अलो लिप्स विथ जोजोबा",
+"hi": "एलो लिप्स विद जोजोबा"
+},
+"pack": "4.25 g (0.15 oz)",
+"desc": {
+"en": "A moisturizing lip product made with aloe vera and jojoba oil, with a blend of waxes. Suited to chapped and dry lips in all seasons, and compact enough to carry with you.",
+"mr": "अलो लिप्स विथ जोजोबा हे ओठांसाठी लिप बाम आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो लिप्स विद जोजोबा एक होंठों के लिए लिप बाम है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Moisturizing lip balm for daily use",
+"mr": "ओठांसाठी लिप बाम",
+"hi": "होंठों के लिए लिप बाम"
+},
+"ing": "Aloe Barbadensis Leaf Extract, Simmondsia Chinensis (Jojoba) Seed Oil, Petrolatum, Ethylhexyl Hydroxystearate, Beeswax, Euphorbia Cerifera (Candelilla) Wax, Myristyl Myristate, Copernicia Cerifera (Carnauba) Wax, Ozokerite, Flavor, Allantoin, Propylparaben",
+"dirs": "Apply to the lips regularly as a moisturizer, particularly in harsh or extreme weather conditions.",
+"src": "global",
+"srcnote": "Global 2015 sheet; India formulation not verified. Pack size matches India brochure (4.25 g).",
+"image": null
+},
+{
+"id": "51",
+"cat": "skin",
+"price": 1709,
+"name": {
+"en": "Aloe Propolis Creme",
+"mr": "अलो प्रोपोलिस क्रीम",
+"hi": "एलो प्रोपोलिस क्रीम"
+},
+"pack": "113 g (4 oz)",
+"desc": {
+"en": "A moisturizing and conditioning creme that combines stabilized aloe vera gel with bee propolis. It also contains chamomile and vitamins A and E.",
+"mr": "अलो प्रोपोलिस क्रीम हे त्वचेसाठी क्रीम आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो प्रोपोलिस क्रीम एक त्वचा के लिए क्रीम है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Moisturizing creme for skin",
+"mr": "त्वचेसाठी क्रीम",
+"hi": "त्वचा के लिए क्रीम"
+},
+"ing": "Aloe Barbadensis Leaf Juice (Stabilized Aloe Vera Gel/gel d'aloès officinal stabilisé), Glyceryl Stearate, Propylene Glycol, Cetyl Alcohol, PEG-100 Stearate, Lanolin, Sorbitol, Ethylhexyl Palmitate, Ethylhexyl Stearate, Diethylhexyl Adipate, Allantoin, Propolis Extract, Lanolin Alcohol, Dimethicone, Tocopherol (Vitamin E Natural/vitamine E naturelle), Beta Carotene (Provitamin A), Zea Mays (Corn) Oil, Chamomilla Recutita (Matricaria) Flower Extract, Triethanolamine, Ascorbic Acid, Disodium EDTA, Diazolidinyl Urea, Methylparaben, Propylparaben, Fragrance (Parfum)",
+"dirs": "Apply liberally as needed.",
+"src": "global",
+"srcnote": "2013 global sheet (Version 10); India formulation not verified. Ingredient list taken from fetch output as bullet list; Water not listed in order given.",
+"image": null
+},
+{
+"id": "61",
+"cat": "skin",
+"price": 1352,
+"name": {
+"en": "Aloe Vera Gelly",
+"mr": "अलो वेरा जेली",
+"hi": "एलो वेरा जेली"
+},
+"pack": "118 mL (4 fl oz)",
+"desc": {
+"en": "A thick, translucent aloe vera gel with humectants and moisturizers that conditions and soothes the skin. It absorbs without staining clothing.",
+"mr": "अलो वेरा जेली हे त्वचेसाठी जेल आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो वेरा जेली एक त्वचा के लिए जेल है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Aloe vera skin gel for soothing and conditioning",
+"mr": "त्वचेसाठी जेल",
+"hi": "त्वचा के लिए जेल"
+},
+"ing": "Aloe Barbadensis Leaf Juice (Stabilized Aloe Vera Gel/gel d'aloès officinal stabilisé), Water (Aqua), Glycerin, Triethanolamine, Carbomer, Tocopherol (Natural Vitamin E/vitamine E naturelle), Allantoin, Ascorbic Acid, Diazolidinyl Urea, Disodium EDTA, Methylparaben",
+"dirs": "Thoroughly cleanse the skin, apply generously, and repeat as needed.",
+"src": "global",
+"srcnote": "Fetch tool paraphrased this; directions not confirmed verbatim. India brochure pack size 118 mL. India formulation not verified.",
+"image": null
+},
+{
+"id": "63",
+"cat": "skin",
+"price": 1418,
+"name": {
+"en": "Aloe Moisturizing Lotion",
+"mr": "अलो मॉइश्चरायझिंग लोशन",
+"hi": "एलो मॉइस्चराइज़िंग लोशन"
+},
+"pack": "118 mL",
+"desc": {
+"en": "A thick, velvety moisturizing lotion made with aloe, collagen, elastin, vitamin E, oils and chamomile extract.",
+"mr": "अलो मॉइश्चरायझिंग लोशन हे त्वचेसाठी लोशन आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो मॉइस्चराइज़िंग लोशन एक त्वचा के लिए लोशन है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Moisturizing lotion for skin",
+"mr": "त्वचेसाठी लोशन",
+"hi": "त्वचा के लिए लोशन"
+},
+"ing": null,
+"dirs": null,
+"src": "IN",
+"srcnote": "Only the India brochure reached; no ingredient sheet readable (shop pages JS-rendered, search hit limit). Description derived from brochure summary.",
+"image": null
+},
+{
+"id": "64",
+"cat": "skin",
+"price": 1352,
+"name": {
+"en": "Aloe Heat Lotion",
+"mr": "अलो हीट लोशन",
+"hi": "एलो हीट लोशन"
+},
+"pack": "118 mL (4 fl oz)",
+"desc": {
+"en": "A rich, pH-balanced massage lotion with aloe vera, menthol and eucalyptus that gives a warming and cooling feel. Designed for use in massage.",
+"mr": "अलो हीट लोशन हे त्वचेसाठी लोशन आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो हीट लोशन एक त्वचा के लिए लोशन है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Warming massage lotion",
+"mr": "त्वचेसाठी लोशन",
+"hi": "त्वचा के लिए लोशन"
+},
+"ing": "Aloe Barbadensis Leaf Juice (Stabilized Aloe Vera Gel/gel d'aloès officinal stabilisé), Water (Aqua), Methyl Salicylate, Glyceryl Stearate, Propanediol, Cetyl Alcohol, Arginine, Menthol, PEG-100 Stearate, Eucalptus Globulus Leaf Oil, Prunus Armeniaca (Apricot) Kernel Oil, Sesamum Indicum (Sesame) Seed Oil, Cetyl Ethylhexanoate, Carbomer, Allantoin, Ascorbic Acid, Disodium EDTA, Phenoxyethanol, Methylisothiazolinone",
+"dirs": "Apply liberally and massage into skin as needed. Avoid contact with eyes. Should contact occur, flush with water for several minutes.",
+"src": "global",
+"srcnote": "'Eucalptus' spelling is as on the sheet. 2013 global sheet; India formulation not verified. Sheet contains methyl salicylate and methylisothiazolinone.",
+"image": null
+},
+{
+"id": "69",
+"cat": "skin",
+"price": 2945,
+"name": {
+"en": "R3 Factor",
+"mr": "आर३ फॅक्टर",
+"hi": "आर३ फैक्टर"
+},
+"pack": "56.7 g (2 oz)",
+"desc": {
+"en": "R3 Factor Skin Defense Creme is a moisturizing creme made with aloe vera gel, soluble collagen and alpha-hydroxy acids, fortified with vitamins A and E. Intended to help skin retain moisture and keep its appearance fresh.",
+"mr": "आर३ फॅक्टर हे त्वचेसाठी क्रीम आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "आर३ फैक्टर एक त्वचा के लिए क्रीम है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Daily face and neck moisturizing creme",
+"mr": "त्वचेसाठी क्रीम",
+"hi": "त्वचा के लिए क्रीम"
+},
+"ing": "Aloe Barbadensis Gel (Stabilized Aloe Vera Gel), Water, Butylene Glycol, Squalane, Methyl Gluceth-20, Cetyl Dimethicone, Prunus Armeniaca (Apricot) Kernel Oil, Glyceryl Stearate, Polyacrylamide, C13-14 Isoparaffin, Laureth-7, Tocopheryl Linoleate, Sodium Hyaluronate, Tocopheryl Acetate, Glycolic Acid, Saccharum Officinarum (Sugar Cane) Extract, Citrus Medica Limonum (Lemon) Fruit Extract, Pyrus Malus (Apple) Extract, Camellia Sinensis Leaf Extract, Retinyl Palmitate, Soluble Collagen, PEG-100 Stearate, Ascorbic Acid, Triethanolamine, Diazolidinyl Urea, Methylparaben, Propylparaben, Fragrance",
+"dirs": "After cleansing, apply to face, neck and other areas where needed. For best results, use both morning and night. May be followed by Firming Foundation Lotion and/or makeup or by Recovering Night Creme at night, if desired.",
+"src": "global",
+"srcnote": "2018 global sheet; India formulation not verified. Contains AHA (glycolic acid) and retinyl palmitate.",
+"image": null
+},
+{
+"id": "70",
+"cat": "skin",
+"price": 1506,
+"name": {
+"en": "Gentlemans Pride",
+"mr": "जेंटलमन्स प्राइड",
+"hi": "जेंटलमैन्स प्राइड"
+},
+"pack": "118 mL (4 fl oz)",
+"desc": {
+"en": "An alcohol-free aftershave lotion that is smooth and silky. It combines moisturizers and stabilized aloe vera gel with rosemary and chamomile, and can also be used as an everyday moisturizer.",
+"mr": "जेंटलमन्स प्राइड हे आफ्टरशेव्ह उत्पादन आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "जेंटलमैन्स प्राइड एक आफ्टरशेव उत्पाद है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Aftershave lotion and moisturizer for men",
+"mr": "आफ्टरशेव्ह उत्पादन",
+"hi": "आफ्टरशेव उत्पाद"
+},
+"ing": "Aloe Barbadensis Gel (Stabilized Aloe Vera Gel), Water, Methyl Gluceth-20, Ethylhexyl Palmitate, Dimethicone, Glyceryl Stearate, Polyacrylamide, C13-14 Isoparaffin, Laureth-7, PEG-100 Stearate, Sodium Hyaluronate, Tocopheryl Acetate, Retinyl Palmitate, Ascorbic Acid, Allantoin, Rosmarinus Officinalis (Rosemary) Leaf Extract, Anthemis Nobilis Flower Extract, Diazolidinyl Urea, Methylparaben, Propylparaben, Fragrance",
+"dirs": "Apply liberally after shaving or exposure to the elements.",
+"src": "global",
+"srcnote": "Global sheet v9; India formulation not verified.",
+"image": null
+},
+{
+"id": "205",
+"cat": "skin",
+"price": 2194,
+"name": {
+"en": "Aloe MSM Gel",
+"mr": "अलो एमएसएम जेल",
+"hi": "एलो एमएसएम जेल"
+},
+"pack": "118 mL (4 fl oz)",
+"desc": {
+"en": "A clear, non-staining gel that combines MSM (methyl sulfonyl methane) with stabilized aloe vera, herbal extracts and other selected ingredients.",
+"mr": "अलो एमएसएम जेल हे त्वचेसाठी जेल आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो एमएसएम जेल एक त्वचा के लिए जेल है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Aloe and MSM gel for topical use",
+"mr": "त्वचेसाठी जेल",
+"hi": "त्वचा के लिए जेल"
+},
+"ing": "Aloe Barbadensis Leaf Juice (Stabilized Aloe Vera Gel/gel d'aloès officinal stabilisé), Water (Aqua), Dimethyl Sulfone (MSM), Glycerin, Triethanolamine, Dimethicone, Arctostaphylos Uva Ursi Leaf Extract, Sodium Hyaluronate, Allantoin, Tocopherol (Natural Vitamin E/vitamine E naturelle), Melaleuca Alternifolia (Tea Tree) Leaf Oil, Rosmarinus Officinalis (Rosemary) Leaf Extract, Salix Alba (Willow) Bark Extract, Polysorbate 80, Ascorbic Acid, Carbomer, Disodium EDTA, Methylparaben, Diazolidinyl Urea",
+"dirs": "Apply generously and massage into the skin. If the product gets in the eyes, rinse with water for several minutes. Reapply as needed.",
+"src": "global",
+"srcnote": "Fetch tool paraphrased this; directions not confirmed verbatim. India brochure says 118 g; sheet says 118 mL; both reported 4 fl oz equivalent.",
+"image": null
+},
+{
+"id": "238",
+"cat": "skin",
+"price": 1509,
+"name": {
+"en": "Forever Aloe Scrub",
+"mr": "फॉरएव्हर अलो स्क्रब",
+"hi": "फॉरएवर एलो स्क्रब"
+},
+"pack": "99 g (3.5 oz)",
+"desc": {
+"en": "A face and body exfoliating scrub for everyday use, made with stabilized aloe vera gel and jojoba oil microspheres. Helps clear dead skin and debris from pores and prepares skin for moisturizer.",
+"mr": "फॉरएव्हर अलो स्क्रब हे त्वचेसाठी स्क्रब/एक्सफोलिएटर आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर एलो स्क्रब एक त्वचा के लिए स्क्रब/एक्सफोलिएटर है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Exfoliating face and body scrub",
+"mr": "त्वचेसाठी स्क्रब/एक्सफोलिएटर",
+"hi": "त्वचा के लिए स्क्रब/एक्सफोलिएटर"
+},
+"ing": "Aloe Barbadensis Leaf Juice (Stabilized Aloe Vera Gel/gel d'aloès officinal stabilisé), Water (Aqua), Hydrogenated Jojoba Oil, Glyceryl Stearate, Propylene Glycol, Sodium Cocoyl Isethionate, Lauramine Oxide, Cetyl Alcohol, Cocamidopropyl Betaine, PEG-100 Stearate, Hydrated Silica, Sodium Lactate, Tocopherol (Natural Vitamin E/vitamine E naturelle), Citric Acid, Ascorbic Acid (Vitamin C), Diazolidinyl Urea, Methylparaben, Propylparaben, Fragrance, Blue 1",
+"dirs": "Apply to wet skin and gently massage with fingertips in a circular motion for two to three minutes, avoiding the eyes. Add water as needed, rinse thoroughly and pat dry.",
+"src": "global",
+"srcnote": "Fetch tool paraphrased this; directions not confirmed verbatim. Global v9 sheet; India formulation not verified.",
+"image": null
+},
+{
+"id": "617",
+"cat": "skin",
+"price": 2022,
+"name": {
+"en": "Aloe Sunscreen",
+"mr": "अलो सनस्क्रीन",
+"hi": "एलो सनस्क्रीन"
+},
+"pack": "118 mL (4 fl oz)",
+"desc": {
+"en": "A broad-spectrum SPF 30 sunscreen lotion that protects against UVA and UVB rays. It contains aloe vera, vitamin E and non-nano zinc oxide, goes on clear, and is water resistant for 80 minutes.",
+"mr": "अलो सनस्क्रीन हे सनस्क्रीन आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो सनस्क्रीन एक सनस्क्रीन है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Broad-spectrum SPF 30 sunscreen lotion",
+"mr": "सनस्क्रीन",
+"hi": "सनस्क्रीन"
+},
+"ing": "Active: Homosalate 8.5%, Octisalate 5.0%, Octocrylene 10.0%, Zinc Oxide 12.6%. Inactive: Aloe barbadensis leaf juice (stabilized aloe vera gel), caprylyl glycol, cetearyl ethylhexanoate, chlorphenesin, diisostearoyl polyglyceryl-3 dimer dilinoleate, ethylhexylglycerin, fragrance, hydrogenated castor oil, magnesium sulfate, phenoxyethanol, polyhydroxystearic acid, potassium sorbate, propanediol, propylheptyl caprylate, sodium gluconate, tocopheryl acetate, tridecane, undecane, VP/hexadecene copolymer, water",
+"dirs": "Apply liberally 15 minutes before sun exposure. Reapply after 80 minutes of swimming or sweating, immediately after towel drying, and at least every 2 hours.",
+"src": "global",
+"srcnote": "US-regulated (OTC drug) formulation; India product (code 617 vs global 199) may differ in filters and SPF. Do not use without verifying against India pack. Pack size 118 mL from India brochure (code 199 there).",
+"image": null
+},
+{
+"id": "647",
+"cat": "skin",
+"price": 2759,
+"name": {
+"en": "Aloe Body Lotion",
+"mr": "अलो बॉडी लोशन",
+"hi": "एलो बॉडी लोशन"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "अलो बॉडी लोशन हे त्वचेसाठी लोशन आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो बॉडी लोशन एक त्वचा के लिए लोशन है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "त्वचेसाठी लोशन",
+"hi": "त्वचा के लिए लोशन"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": "No readable official sheet found; shop pages returned error pages; not in India brochure.",
+"image": null
+},
+{
+"id": "87",
+"cat": "skin",
+"price": 748,
+"name": {
+"en": "Radiance By Forever Face Wash",
+"mr": "रेडियन्स बाय फॉरएव्हर फेस वॉश",
+"hi": "रेडियन्स बाय फॉरएवर फेस वॉश"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "रेडियन्स बाय फॉरएव्हर फेस वॉश हे चेहऱ्यासाठी क्लींजर आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "रेडियन्स बाय फॉरएवर फेस वॉश एक चेहरे के लिए क्लींज़र है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "चेहऱ्यासाठी क्लींजर",
+"hi": "चेहरे के लिए क्लींज़र"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": "No official sheet found; not in 2018/19 India brochure.",
+"image": null
+},
+{
+"id": "88",
+"cat": "skin",
+"price": 888,
+"name": {
+"en": "Radiance By Forever Moisturiser",
+"mr": "रेडियन्स बाय फॉरएव्हर मॉइश्चरायझर",
+"hi": "रेडियन्स बाय फॉरएवर मॉइस्चराइज़र"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "रेडियन्स बाय फॉरएव्हर मॉइश्चरायझर हे चेहऱ्यासाठी मॉइश्चरायझर आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "रेडियन्स बाय फॉरएवर मॉइस्चराइज़र एक चेहरे के लिए मॉइस्चराइज़र है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "चेहऱ्यासाठी मॉइश्चरायझर",
+"hi": "चेहरे के लिए मॉइस्चराइज़र"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": "No official sheet found; not in 2018/19 India brochure.",
+"image": null
+},
+{
+"id": "89",
+"cat": "skin",
+"price": 881,
+"name": {
+"en": "Radiance By Forever Toner",
+"mr": "रेडियन्स बाय फॉरएव्हर टोनर",
+"hi": "रेडियन्स बाय फॉरएवर टोनर"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "रेडियन्स बाय फॉरएव्हर टोनर हे चेहऱ्यासाठी टोनर आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "रेडियन्स बाय फॉरएवर टोनर एक चेहरे के लिए टोनर है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "चेहऱ्यासाठी टोनर",
+"hi": "चेहरे के लिए टोनर"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": "No official sheet found; not in 2018/19 India brochure.",
+"image": null
+},
+{
+"id": "90",
+"cat": "skin",
+"price": 881,
+"name": {
+"en": "Radiance By Forever Mud Mask Scrub",
+"mr": "रेडियन्स बाय फॉरएव्हर मड मास्क स्क्रब",
+"hi": "रेडियन्स बाय फॉरएवर मड मास्क स्क्रब"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "रेडियन्स बाय फॉरएव्हर मड मास्क स्क्रब हे चेहऱ्यासाठी मड मास्क स्क्रब आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "रेडियन्स बाय फॉरएवर मड मास्क स्क्रब एक चेहरे के लिए मड मास्क स्क्रब है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "चेहऱ्यासाठी मड मास्क स्क्रब",
+"hi": "चेहरे के लिए मड मास्क स्क्रब"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": "No official sheet found; not in 2018/19 India brochure.",
+"image": null
+},
+{
+"id": "605",
+"cat": "skin",
+"price": 2378,
+"name": {
+"en": "Refreshing Gel Cleanser",
+"mr": "रिफ्रेशिंग जेल क्लींजर",
+"hi": "रिफ्रेशिंग जेल क्लींज़र"
+},
+"pack": "118 mL (4 fl oz)",
+"desc": {
+"en": "A gel cleanser that uses a gel delivery system rather than a soap base, so it cleans without stripping the skin. Made with stabilized aloe vera gel, botanicals and cold-pressed baobab oil for morning and night use.",
+"mr": "रिफ्रेशिंग जेल क्लींजर हे चेहऱ्यासाठी क्लींजर आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "रिफ्रेशिंग जेल क्लींज़र एक चेहरे के लिए क्लींज़र है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Gel face cleanser for daily use",
+"mr": "चेहऱ्यासाठी क्लींजर",
+"hi": "चेहरे के लिए क्लींज़र"
+},
+"ing": "Aloe Barbadensis Leaf Juice (Stabilized Aloe Vera Gel/ gel d'aloès officinal stabilisé), Water (Aqua/Eau), Decyl Glucoside, Propanediol, Caprylyl Methicone, Polyacrylate Crosspolymer-6, Sodium Cocoyl Glycinate, 1,2-Hexanediol, Adansonia Digitata Seed Oil Polyglyceryl-6 Esters, Sorbitan Oleate Decylglucoside Crosspolymer, Coco-Glucoside, Glyceryl Oleate, Acacia Concinna Fruit Extract, Balanites Aegyptiaca Fruit Extract, Gypsophila Paniculata Root Extract, Caprylhydroxamic Acid, Caprylyl Glycol, Ethylhexylglycerin, Sodium Cocoyl Apple Amino Acids, Caesalpinia Spinosa Gum, Hydroxyacetophenone, Disodium EDTA, Potassium Sorbate",
+"dirs": "Apply a generous amount to wet fingers, massage into the skin, and rinse thoroughly. For best results, follow with an illuminating or refining gel mask. Avoid contact with the eyes. If eye irritation occurs, rinse thoroughly with water. If irritation persists, stop use and consult a physician.",
+"src": "global",
+"srcnote": "Directions from fetch summary (near-verbatim). India formulation not verified.",
+"image": null
+},
+{
+"id": "606",
+"cat": "skin",
+"price": 2257,
+"name": {
+"en": "Sonya Illuminating Gel",
+"mr": "सोन्या इल्युमिनेटिंग जेल",
+"hi": "सोन्या इल्यूमिनेटिंग जेल"
+},
+"pack": "28.3 g (1 oz)",
+"desc": {
+"en": "A quick-absorbing gel for the face containing encapsulated peptides, licorice root, an algae blend and five Asian botanicals, intended to support a more even-looking, radiant complexion. Part of the Sonya daily skincare system.",
+"mr": "सोन्या इल्युमिनेटिंग जेल हे त्वचेसाठी जेल आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "सोन्या इल्यूमिनेटिंग जेल एक त्वचा के लिए जेल है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Illuminating face gel for use after cleansing",
+"mr": "त्वचेसाठी जेल",
+"hi": "त्वचा के लिए जेल"
+},
+"ing": "Aloe Barbadensis Leaf Juice (Stabilized Aloe Vera Gel/gel d'aloès officinal stabilisé), Water (Aqua/Eau), Propanediol, Caprylyl Methicone, Niacinamide, Cetearyl Olivate, Sodium Acrylates Copolymer, Butylene Glycol, Sorbitan Olivate, Lecithin, Isopentyldiol, Trifolium Pratense (Clover) Flower Extract, Scutellaria Baicalensis Root Extract, Glycyrrhiza Glabra (Licorice) Root Extract, Morus Alba Root Extract, Artemisia Caprillaris Flower Extract, Zizyphus Jujuba Fruit Extract, 1,2-Hexanediol, Caprylhydroxamic Acid, Caprylyl Glycol, Ethylhexylglycerin, Hydrogenated Lecithin, Sodium Oleate, Oligopeptide-68, Disodium EDTA, Sorbitan Laurate, Hydroxyethylcellulose, Acetyl Dipeptide-1 Cetyl Ester, Dicrateria Rotunda Oil, Ruttnera Lamellosa Oil, Sodium Ascorbate, Phytic Acid",
+"dirs": "Apply a small amount after cleansing and massage over the entire face. Rinse thoroughly in the morning. Use at least 2 to 3 times a week. Avoid contact with the eyes. If irritation occurs, rinse thoroughly with water. If irritation continues, stop use and consult a physician.",
+"src": "global",
+"srcnote": "Directions from fetch summary. India formulation not verified.",
+"image": null
+},
+{
+"id": "554",
+"cat": "skin",
+"price": 3328,
+"name": {
+"en": "Infinite Hydrating Cleanser",
+"mr": "इन्फिनिट हायड्रेटिंग क्लींजर",
+"hi": "इन्फिनिट हाइड्रेटिंग क्लींज़र"
+},
+"pack": "118 mL (4 fl oz)",
+"desc": {
+"en": "A gentle, fragrance-free and sulfate-free cleanser made with stabilized aloe vera gel, apple extract, apple amino acids and sunflower seed oil. It cleanses without drying and leaves skin hydrated.",
+"mr": "इन्फिनिट हायड्रेटिंग क्लींजर हे चेहऱ्यासाठी क्लींजर आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "इन्फिनिट हाइड्रेटिंग क्लींज़र एक चेहरे के लिए क्लींज़र है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Face cleanser for morning and evening use",
+"mr": "चेहऱ्यासाठी क्लींजर",
+"hi": "चेहरे के लिए क्लींज़र"
+},
+"ing": "Aloe Barbadensis Leaf Juice (Stabilized Aloe Vera Gel), Water, Helianthus Annuus (Sunflower) Seed Oil, Caprylic/Capric Triglyceride, Propanediol, Sodium Cocoyl Glycinate, Sodium Cocoyl Apple Amino Acids, Cetearyl Alcohol, Capryloyl Glycerin/Sebacic Acid Copolymer, Sorbitan Laurate, Diheptyl Succinate, CocoGlucoside, Ethylhexylglycerin, Caprylyl Glycol, Caprylhydroxamic Acid, Pyrus Malus (Apple) Fruit Extract, Glycerin, Arginine, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, 1,2-Hexanediol, Polyhydroxystearic Acid, Stearic Acid, Xanthan Gum, Phytic Acid",
+"dirs": "Massage a small amount onto damp fingertips in upward, outward circles toward the hairline. Rinse thoroughly, then gently pat the skin dry with a towel. Use morning and evening.",
+"src": "global",
+"srcnote": "Directions from fetch summary. India formulation not verified.",
+"image": null
+},
+{
+"id": "555",
+"cat": "skin",
+"price": 5287,
+"name": {
+"en": "Infinite Firming Serum",
+"mr": "इन्फिनिट फर्मिंग सीरम",
+"hi": "इन्फिनिट फर्मिंग सीरम"
+},
+"pack": "30 mL (1 fl oz)",
+"desc": {
+"en": "A fragrance-free serum with stabilized aloe vera, hydrolyzed sodium hyaluronate, a peptide complex, yeast extract and whey protein. Intended to support skin's firmness and smooth look.",
+"mr": "इन्फिनिट फर्मिंग सीरम हे चेहऱ्यासाठी सीरम आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "इन्फिनिट फर्मिंग सीरम एक चेहरे के लिए सीरम है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Face and neck serum for use after cleansing",
+"mr": "चेहऱ्यासाठी सीरम",
+"hi": "चेहरे के लिए सीरम"
+},
+"ing": "Aloe Barbadensis Leaf Juice (Stabilized* Aloe Vera Gel), Water, Butylene Glycol, Glycerin, Hydroxyethylcellulose, 1,2-Hexanediol, Dextran, Tripeptide-1, Trifluoroacetyl Tripeptide-2, Hydrogenated Starch Hydrolysate, Yeast Extract, Whey Protein, Caprooyl Tetrapeptide-3, Caprylhydroxamic Acid, Caprylyl Glycol, Ethylhexylglycerin, Propanediol, Hydrolyzed Sodium Hyaluronate, Sodium Hyaluronate, Arginine, Potassium Sorbate",
+"dirs": "Pump once and apply with quick, gentle sweeping motions over the entire face. Apply one more pump to the neck, sweeping upward toward the chin. Use morning and evening after cleansing.",
+"src": "global",
+"srcnote": "Directions from fetch summary. Official copy makes wrinkle/progerin claims which were omitted.",
+"image": null
+},
+{
+"id": "558",
+"cat": "skin",
+"price": 5901,
+"name": {
+"en": "Infinite Restoring Cream",
+"mr": "इन्फिनिट रिस्टोअरिंग क्रीम",
+"hi": "इन्फिनिट रिस्टोरिंग क्रीम"
+},
+"pack": "48.2 g",
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "इन्फिनिट रिस्टोअरिंग क्रीम हे त्वचेसाठी क्रीम आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "इन्फिनिट रिस्टोरिंग क्रीम एक त्वचा के लिए क्रीम है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Restoring face creme",
+"mr": "त्वचेसाठी क्रीम",
+"hi": "त्वचा के लिए क्रीम"
+},
+"ing": null,
+"dirs": null,
+"src": "IN",
+"srcnote": "Only India brochure pack size (48.2 g); ingredient sheet/shop page not readable.",
+"image": null
+},
+{
+"id": "559",
+"cat": "skin",
+"price": 1996,
+"name": {
+"en": "Smoothing Exfoliator",
+"mr": "स्मूदिंग एक्सफोलिएटर",
+"hi": "स्मूदिंग एक्सफोलिएटर"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "स्मूदिंग एक्सफोलिएटर हे त्वचेसाठी स्क्रब/एक्सफोलिएटर आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "स्मूदिंग एक्सफोलिएटर एक त्वचा के लिए स्क्रब/एक्सफोलिएटर है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "त्वचेसाठी स्क्रब/एक्सफोलिएटर",
+"hi": "त्वचा के लिए स्क्रब/एक्सफोलिएटर"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": "Not found; not in India brochure.",
+"image": null
+},
+{
+"id": "561",
+"cat": "skin",
+"price": 2113,
+"name": {
+"en": "Awakening Eye Cream",
+"mr": "अवेकनिंग आय क्रीम",
+"hi": "अवेकनिंग आई क्रीम"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "अवेकनिंग आय क्रीम हे डोळ्यांभोवतीच्या त्वचेसाठी क्रीम आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "अवेकनिंग आई क्रीम एक आँखों के आसपास की त्वचा के लिए क्रीम है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "डोळ्यांभोवतीच्या त्वचेसाठी क्रीम",
+"hi": "आँखों के आसपास की त्वचा के लिए क्रीम"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": "Shop page unreadable (error page); no sheet fetched.",
+"image": null
+},
+{
+"id": "612",
+"cat": "skin",
+"price": 1715,
+"name": {
+"en": "Aloe Activator",
+"mr": "अलो ॲक्टिव्हेटर",
+"hi": "एलो एक्टिवेटर"
+},
+"pack": "130 mL (4.4 fl oz)",
+"desc": {
+"en": "A multi-purpose aloe-based liquid made with stabilized aloe vera gel and allantoin. Gentle enough for the face including the eye area and for sensitive skin, it cleans, soothes and refreshes.",
+"mr": "अलो ॲक्टिव्हेटर हे Forever Living चे उत्पादन आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो एक्टिवेटर एक Forever Living का उत्पाद है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Aloe liquid for cleansing and refreshing skin",
+"mr": "Forever Living चे उत्पादन",
+"hi": "Forever Living का उत्पाद"
+},
+"ing": "Aloe Barbadensis Leaf Juice (Stabilized Aloe Vera Gel), 1,2-Hexanediol, Allantoin, Disodium EDTA, Potassium Sorbate",
+"dirs": "Apply to a cotton ball and gently wipe over the skin to clean or freshen. Avoid contact with eyes. If eye irritation occurs, rinse with water. If irritation persists, stop use and consult a physician.",
+"src": "global",
+"srcnote": "Fetch tool paraphrased this; directions not confirmed verbatim. Ingredient list from fetch summary (order and completeness not confirmed verbatim). Global description says over 90% aloe, India brochure says over 98%; description omits percentage.",
+"image": null
+},
+{
+"id": "564",
+"cat": "skin",
+"price": 1301,
+"name": {
+"en": "Aloe Cooling Lotion",
+"mr": "अलो कूलिंग लोशन",
+"hi": "एलो कूलिंग लोशन"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "अलो कूलिंग लोशन हे त्वचेसाठी लोशन आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो कूलिंग लोशन एक त्वचा के लिए लोशन है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "त्वचेसाठी लोशन",
+"hi": "त्वचा के लिए लोशन"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": "Shop pages unreadable; not in India brochure.",
+"image": null
+},
+{
+"id": "40",
+"cat": "skin",
+"price": 2043,
+"name": {
+"en": "Aloe First",
+"mr": "अलो फर्स्ट",
+"hi": "एलो फर्स्ट"
+},
+"pack": "473 mL (16 fl oz)",
+"desc": {
+"en": "A skin-soothing spray built on stabilized aloe vera gel, with bee propolis, allantoin and a blend of plant extracts. It can be used on the skin, and on hair as a pre-perm solution.",
+"mr": "अलो फर्स्ट हे Forever Living चे उत्पादन आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो फर्स्ट एक Forever Living का उत्पाद है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Soothing aloe spray for skin",
+"mr": "Forever Living चे उत्पादन",
+"hi": "Forever Living का उत्पाद"
+},
+"ing": "Aloe Barbadensis Gel (Stabilized Aloe Vera Gel), Water, Allantoin, Glycerin, Tocopherol (Vitamin E Natural), Bee Propolis, Calendula Officinalis Flower Extract, Achillea Millefolium Extract, Thymus Vulgaris (Thyme) Flower/Leaf Extract, Anthemis Nobilis Flower Extract, Taraxacum Officinale (Dandelion) Rhizome/Root Extract, Eucalyptus Globulus Leaf Extract, Passiflora Edulis Flower Extract, Salvia Officinalis (Sage) Leaf Extract, Zingiber Officinale (Ginger) Root Extract, Borago Officinalis Extract, Santalum Album (Sandalwood) Extract, Polysorbate 20, Sodium Citrate, Diazolidinyl Urea, Methylparaben",
+"dirs": "Apply liberally to the skin as needed.",
+"src": "global",
+"srcnote": "Fetch tool paraphrased this; directions not confirmed verbatim. Official copy lists first-aid uses (cuts, burns) which were omitted.",
+"image": null
+},
+{
+"id": "28",
+"cat": "personal",
+"price": 878,
+"name": {
+"en": "Forever Bright Toothgel",
+"mr": "फॉरएव्हर ब्राइट टूथजेल",
+"hi": "फॉरएवर ब्राइट टूथजेल"
+},
+"pack": "130 g (4.6 oz)",
+"desc": {
+"en": "Forever Bright Toothgel is an aloe-based toothgel formulated for the whole family. It contains stabilized aloe vera gel and bee propolis, with natural peppermint and spearmint flavourings for a fresh, clean mouth-feel. The sheet notes it does not contain fluoride.",
+"mr": "फॉरएव्हर ब्राइट टूथजेल हे टूथजेल (दात घासण्यासाठी) आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर ब्राइट टूथजेल एक टूथजेल (दाँत साफ़ करने के लिए) है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Toothgel for brushing teeth after meals.",
+"mr": "टूथजेल (दात घासण्यासाठी)",
+"hi": "टूथजेल (दाँत साफ़ करने के लिए)"
+},
+"ing": "Aloe Barbadensis Gel (Stabilized Aloe Vera Gel), Sorbitol, Hydrated Silica, Glycerin, Sodium Lauryl Sulfate, Chondrus Crispus (Carrageenan), Flavor (Aroma), Bee Propolis, Sodium Saccharin, Sodium Benzoate, Chlorophyllin-Copper Complex.",
+"dirs": "Brush teeth after meals with Forever Bright Aloe Vera Toothgel for sparkling teeth and fresher breath. Does not contain fluoride.",
+"src": "global",
+"srcnote": "US product sheet (2015 manual); formulation for India may differ - verify against Indian pack. India 2018/19 brochure also lists 130 g. Sheet text copied via page summarizer; check punctuation against PDF. No image URL seen.",
+"image": null
+},
+{
+"id": "32",
+"cat": "personal",
+"price": 554,
+"name": {
+"en": "Dream By Forever",
+"mr": "ड्रीम बाय फॉरएव्हर",
+"hi": "ड्रीम बाय फॉरएवर"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "ड्रीम बाय फॉरएव्हर हे Forever Living चे उत्पादन आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "ड्रीम बाय फॉरएवर एक Forever Living का उत्पाद है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Forever Living product (details to be confirmed from the pack label)",
+"mr": "Forever Living चे उत्पादन",
+"hi": "Forever Living का उत्पाद"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": "No readable official sheet found; foreverliving.com shop page returned login error. Not in 2016 US catalog, KEN catalog or GRC 2023 brochure text read.",
+"image": null
+},
+{
+"id": "33",
+"cat": "personal",
+"price": 554,
+"name": {
+"en": "Desire By Forever",
+"mr": "डिझायर बाय फॉरएव्हर",
+"hi": "डिज़ायर बाय फॉरएवर"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "डिझायर बाय फॉरएव्हर हे Forever Living चे उत्पादन आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "डिज़ायर बाय फॉरएवर एक Forever Living का उत्पाद है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Forever Living product (details to be confirmed from the pack label)",
+"mr": "Forever Living चे उत्पादन",
+"hi": "Forever Living का उत्पाद"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": "No readable official sheet found. Not in catalogs read.",
+"image": null
+},
+{
+"id": "67",
+"cat": "personal",
+"price": 768,
+"name": {
+"en": "Aloe Ever-Shield Deostick",
+"mr": "अलो एव्हर-शील्ड डिओस्टिक",
+"hi": "एलो एवर-शील्ड डियोस्टिक"
+},
+"pack": "92.1 g (3.25 oz)",
+"desc": {
+"en": "Aloe Ever-Shield Deodorant Stick provides all-day protection against underarm odor and can be applied directly after showering or waxing without stinging. It glides on smoothly, does not stain clothes, and is made with aloe vera and plant extracts. The sheet states it contains no propylene glycol, triclosan or harsh aluminum salts.",
+"mr": "अलो एव्हर-शील्ड डिओस्टिक हे डिओडोरंट स्टिक आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो एवर-शील्ड डियोस्टिक एक डियोडरेंट स्टिक है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Underarm deodorant stick for daily use.",
+"mr": "डिओडोरंट स्टिक",
+"hi": "डियोडरेंट स्टिक"
+},
+"ing": "Glycerin, Water (Aqua), Glycereth-26, Sodium Stearate, Aloe Barbadensis Leaf Juice (Stabilized Aloe Vera Gel/gel d'aloès officinal stabilisé), Hamamelis Virginiana (Witch Hazel) Water, Steareth-20, PEG-40 Hydrogenated Castor Oil, Dimethicone PEG-8 Meadowfoamate, Calendula Officinalis Flower Extract, Olea Europaea (Olive) Leaf Extract, Uncaria Tomentosa Extract, Betula Alba Bark Extract, Galium Aparine Extract, Lonicera Japonica (Honeysuckle) Flower Extract, Maranta Arundinacea Root Extract, Chondrus Crispus (Carrageenan) Extract, Ethylhexylglycerin, Fragrance (Parfum).",
+"dirs": "Apply Aloe Ever-Shield under your arms every day.",
+"src": "global",
+"srcnote": "US/Canada bilingual sheet; India brochure lists 92.1 g. Verify formulation against Indian pack.",
+"image": null
+},
+{
+"id": "284",
+"cat": "personal",
+"price": 638,
+"name": {
+"en": "Aloe Avocado Face & Body Soap",
+"mr": "अलो ॲव्होकॅडो फेस आणि बॉडी साबण",
+"hi": "एलो एवोकाडो फेस और बॉडी साबुन"
+},
+"pack": "150 g",
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "अलो ॲव्होकॅडो फेस आणि बॉडी साबण हे साबण आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो एवोकाडो फेस और बॉडी साबुन एक साबुन है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "साबण",
+"hi": "साबुन"
+},
+"ing": null,
+"dirs": null,
+"src": "IN",
+"srcnote": "Only India brochure (2018/19) pack size 150 g and 'avocado, vitamins A, C and E'. Sheet gallery .../284_AvocadoFaceBodySoap_ENG_VER7.pdf found but fetch hit redirect and rate limit before reading; ingredients/directions not read. Retry.",
+"image": null
+},
+{
+"id": "633",
+"cat": "personal",
+"price": 2252,
+"name": {
+"en": "Aloe Liquid Soap",
+"mr": "अलो लिक्विड साबण",
+"hi": "एलो लिक्विड साबुन"
+},
+"pack": "473 ml (16 fl. oz.) per US sheet",
+"desc": {
+"en": "Aloe Liquid Soap is a pearlescent, moisturizing liquid cleanser with a generous amount of aloe, for hands, face, hair and body. It is described as gentle, pH-balanced and biodegradable, with a no-tears formula.",
+"mr": "अलो लिक्विड साबण हे साबण आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो लिक्विड साबुन एक साबुन है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Liquid cleanser for washing hands and body.",
+"mr": "साबण",
+"hi": "साबुन"
+},
+"ing": "Aloe Barbadensis Gel (Stabilized Aloe Vera Gel), Water (Aqua), Sodium C14-16 Olefin Sulfonate, Laurylamidopropyl Betaine, Propanediol, PEG-80 Sorbitan Laurate, Sodium Trideceth Sulfate, PEG-150 Distearate, Cocamidopropyl Hydroxysultaine, Disodium Lauroamphodiacetate, Sodium Laureth13 Carboxylate, Glycol Stearate, Citric Acid, Sodium Chloride, Phenoxyethanol, Methylisothiazolinone, Fragrance (Parfum).",
+"dirs": "Release the lock mechanism and dispense a small amount of Aloe Liquid Soap onto wet hands. Gently work into a thick lather for thorough cleansing. Rinse with warm water and dry.",
+"src": "global",
+"srcnote": "US sheet; description paraphrased from summarizer output. India pack size and formulation not verified (India 2018/19 brochure lists a 450 ml Aloe Hand Soap, which may be a different product).",
+"image": null
+},
+{
+"id": "640",
+"cat": "personal",
+"price": 2226,
+"name": {
+"en": "Aloe-Jojoba Shampoo",
+"mr": "अलो-जोजोबा शॅम्पू",
+"hi": "एलो-जोजोबा शैम्पू"
+},
+"pack": null,
+"desc": {
+"en": "Aloe-Jojoba Shampoo is a sulphate-free everyday shampoo for all hair types that combines aloe vera gel, vitamin A and jojoba to cleanse and moisturise the scalp and hair.",
+"mr": "अलो-जोजोबा शॅम्पू हे केसांसाठी शॅम्पू आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो-जोजोबा शैम्पू एक बालों के लिए शैम्पू है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Everyday shampoo for all hair types.",
+"mr": "केसांसाठी शॅम्पू",
+"hi": "बालों के लिए शैम्पू"
+},
+"ing": null,
+"dirs": null,
+"src": "global",
+"srcnote": "Ingredients not found for current formulation. A KEN catalog entry (codes 521/522, different/older formulation, contains sulfates) was NOT used. Pack size conflicts: 296 ml (GRC 2023) vs 300 ml (India 2018/19 brochure); left null.",
+"image": null
+},
+{
+"id": "641",
+"cat": "personal",
+"price": 2499,
+"name": {
+"en": "Aloe-Jojoba Conditioner",
+"mr": "अलो-जोजोबा कंडिशनर",
+"hi": "एलो-जोजोबा कंडीशनर"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "अलो-जोजोबा कंडिशनर हे केसांसाठी कंडिशनर आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो-जोजोबा कंडीशनर एक बालों के लिए कंडीशनर है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "केसांसाठी कंडिशनर",
+"hi": "बालों के लिए कंडीशनर"
+},
+"ing": null,
+"dirs": null,
+"src": "IN",
+"srcnote": "No official sheet for current conditioner found. KEN catalog 'Conditioning Rinse' (contains parabens, older formulation) not used. India 2018/19 brochure lists 'Conditioning Rinse' 300 ml and GRC lists 296 ml; names/formulation may differ; left null.",
+"image": null
+},
+{
+"id": "646",
+"cat": "personal",
+"price": 2759,
+"name": {
+"en": "Aloe Body Wash",
+"mr": "अलो बॉडी वॉश",
+"hi": "एलो बॉडी वॉश"
+},
+"pack": "236 ml (GRC brochure)",
+"desc": {
+"en": "Aloe Body Wash is a gentle, creamy-foaming body cleanser with an amber and woods fragrance, featuring aloe and vitamins A, C and E.",
+"mr": "अलो बॉडी वॉश हे बॉडी वॉश आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "एलो बॉडी वॉश एक बॉडी वॉश है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Body cleanser for use in the bath or shower.",
+"mr": "बॉडी वॉश",
+"hi": "बॉडी वॉश"
+},
+"ing": null,
+"dirs": null,
+"src": "global",
+"srcnote": "Ingredients/directions not found; shop page unreadable. Pack size from Greek brochure; India pack not verified.",
+"image": null
+},
+{
+"id": "82",
+"cat": "personal",
+"price": 1156,
+"name": {
+"en": "Forever Bhringraj Hair Fall Control Oil",
+"mr": "फॉरएव्हर भृंगराज हेअर फॉल कंट्रोल ऑइल",
+"hi": "फॉरएवर भृंगराज हेयर फॉल कंट्रोल ऑयल"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "फॉरएव्हर भृंगराज हेअर फॉल कंट्रोल ऑइल हे केसांसाठी तेल आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर भृंगराज हेयर फॉल कंट्रोल ऑयल एक बालों के लिए तेल है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "केसांसाठी तेल",
+"hi": "बालों के लिए तेल"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": "Only unreadable shop page (foreverliving.com/shop/are/en-us/products/082-BHRINGRAJ-HAIR-OIL) and price lists found; no official sheet read.",
+"image": null
+},
+{
+"id": "644",
+"cat": "personal",
+"price": 3175,
+"name": {
+"en": "Forever Malosi",
+"mr": "फॉरएव्हर मालोसी",
+"hi": "फॉरएवर मालोसी"
+},
+"pack": "30 ml (GRC brochure)",
+"desc": {
+"en": "Forever Malosi Fine Fragrance is a fragrance for him with an intriguing woodsy scent with spices.",
+"mr": "फॉरएव्हर मालोसी हे Forever Living चे उत्पादन आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर मालोसी एक Forever Living का उत्पाद है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Fine fragrance for men.",
+"mr": "Forever Living चे उत्पादन",
+"hi": "Forever Living का उत्पाद"
+},
+"ing": null,
+"dirs": null,
+"src": "global",
+"srcnote": "Ingredients not found. Product listed as 'Fine Fragrance'; India product name/size may differ.",
+"image": null
+},
+{
+"id": "643",
+"cat": "personal",
+"price": 3175,
+"name": {
+"en": "Forever Alofa",
+"mr": "फॉरएव्हर अलोफा",
+"hi": "फॉरएवर अलोफा"
+},
+"pack": "30 ml (GRC brochure)",
+"desc": {
+"en": "Forever Alofa Fine Fragrance is a fragrance for her with an alluring floral scent with a hint of citrus.",
+"mr": "फॉरएव्हर अलोफा हे Forever Living चे उत्पादन आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर अलोफा एक Forever Living का उत्पाद है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Fine fragrance for women.",
+"mr": "Forever Living चे उत्पादन",
+"hi": "Forever Living का उत्पाद"
+},
+"ing": null,
+"dirs": null,
+"src": "global",
+"srcnote": "Ingredients not found. India name/size may differ.",
+"image": null
+},
+{
+"id": "6318",
+"cat": "personal",
+"price": 143,
+"name": {
+"en": "Forever Hand Sanitizer",
+"mr": "फॉरएव्हर हँड सॅनिटायझर",
+"hi": "फॉरएवर हैंड सैनिटाइज़र"
+},
+"pack": "59 ml (2 oz)",
+"desc": {
+"en": "Forever Hand Sanitizer with Aloe & Honey is a hand sanitizer containing stabilized aloe and hydrating honey, with a lemon and lavender scent. It comes in a 2 oz travel-size bottle.",
+"mr": "फॉरएव्हर हँड सॅनिटायझर हे हँड सॅनिटायझर आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर हैंड सैनिटाइज़र एक हैंड सैनिटाइज़र है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "Alcohol-based hand sanitizer for use when soap and water are unavailable.",
+"mr": "हँड सॅनिटायझर",
+"hi": "हैंड सैनिटाइज़र"
+},
+"ing": "Active Ingredient: Ethyl Alcohol. Inactive Ingredients: Water (Aqua), Aloe Barbadensis Leaf Juice (Stabilized Aloe Vera Gel), Honey, Isopropyl Alcohol, Fragrance (Parfum), Glycerin, Tetrahydroxypropyl Ethylenediamine, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Tocopheryl Acetate, Isopropyl Myristate.",
+"dirs": "Wet hands thoroughly with product. Briskly rub hands together until dry. Children under 6 years of age should be supervised when using this product. Warnings: For external use only. Flammable. Keep away from fire or flame. Do not use in or near the eyes; if contact occurs, rinse thoroughly with water. Avoid contact with broken skin. Stop use and ask a doctor if rash or irritation develops and lasts. Keep out of reach of children. If swallowed, get medical help or contact a Poison Control Center right away.",
+"src": "global",
+"srcnote": "US sheet is global code 318 (India code 6318): match by name; formulation (ethyl alcohol, US OTC wording) may differ in India. Warnings text typos from source corrected by me; check against PDF. India brochure lists 59 ml.",
+"image": null
+},
+{
+"id": "80005",
+"cat": "personal",
+"price": 2500,
+"name": {
+"en": "Forever F04 Eau De Parfum",
+"mr": "फॉरएव्हर एफ०४ ओ द परफम",
+"hi": "फॉरएवर एफ०४ ओ द परफम"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "फॉरएव्हर एफ०४ ओ द परफम हे सुगंध (परफ्यूम) आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर एफ०४ ओ द परफम एक सुगंध (परफ्यूम) है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "सुगंध (परफ्यूम)",
+"hi": "सुगंध (परफ्यूम)"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": "No official sheet found.",
+"image": null
+},
+{
+"id": "700",
+"cat": "personal",
+"price": 1194,
+"name": {
+"en": "Forever Detergent Liquipak",
+"mr": "फॉरएव्हर डिटर्जंट लिक्विपॅक",
+"hi": "फॉरएवर डिटर्जेंट लिक्विपैक"
+},
+"pack": null,
+"desc": {
+"en": "Official label details for this product are not yet confirmed on this site. Please check the pack label or message us for current information.",
+"mr": "फॉरएव्हर डिटर्जंट लिक्विपॅक हे लिक्विड डिटर्जंट आहे. अधिकृत लेबलनुसार घटक व वापराची पद्धत खाली दिली आहे. वैयक्तिक परिणाम वेगवेगळे असू शकतात.",
+"hi": "फॉरएवर डिटर्जेंट लिक्विपैक एक लिक्विड डिटर्जेंट है। अधिकृत लेबल के अनुसार सामग्री और उपयोग की विधि नीचे दी गई है। परिणाम व्यक्ति के अनुसार अलग हो सकते हैं।"
+},
+"use": {
+"en": "See pack label",
+"mr": "लिक्विड डिटर्जंट",
+"hi": "लिक्विड डिटर्जेंट"
+},
+"ing": null,
+"dirs": null,
+"src": null,
+"srcnote": "No official sheet found. Forever Aloe MPD 2X Ultra exists but is a different product; not used.",
+"image": null
+}
+]
